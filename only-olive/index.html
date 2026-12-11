@@ -185,7 +185,7 @@ section{padding:clamp(70px,10vw,130px) 0}
 .tot .big{font-family:Fraunces;font-size:1.5rem;font-weight:600;border-top:1px solid rgba(38,48,26,.15);padding-top:.5rem;margin-top:.3rem}
 .drawer .btn{width:100%;justify-content:center;margin-top:1rem}
 .demo{font-size:.78rem;opacity:.6;text-align:center;margin-top:.6rem}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ol);color:var(--cr);padding:.8rem 1.3rem;border-radius:999px;font-weight:700;z-index:90;transition:transform .3s}
+.toast{position:fixed;left:50%;bottom:24px;max-width:90vw;text-align:center;transform:translate(-50%,160px);background:var(--ol);color:var(--cr);padding:.8rem 1.3rem;border-radius:999px;font-weight:700;z-index:90;transition:transform .3s}
 .toast.show{transform:translate(-50%,0)}
 
 footer{background:#1B2312;color:rgba(246,240,223,.78);padding:60px 0 34px;font-size:.92rem}
@@ -202,12 +202,12 @@ footer .logo b{color:var(--cr)}
 </head>
 <body>
 
-<div class="top">Envío gratis a partir de 40 € · Usa <b>FERIA10</b> y llévate un 10 % hasta el 16/02 · <a href="../">I Feria del Aceite de Córdoba, 13/02 →</a></div>
+<div class="top">Prerreserva tus botellas de la cosecha nueva y recógelas sin colas · <b>FERIA10</b>: −10 % · <a href="../">I Feria del Aceite de Córdoba, 13/02 →</a></div>
 
 <nav class="nav" aria-label="Principal"><div class="wrap">
  <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#26301A"/><path d="M20 8c6 5 8 10 8 14a8 8 0 0 1-16 0c0-4 2-9 8-14z" fill="#CFA52B"/><path d="M20 12c-2 4-3 7-3 10" stroke="#F6F0DF" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".7"/></svg><b>Only <i>Olive</i></b></a>
  <div class="menu"><a href="#historia">Historia</a><a href="#territorio">Territorio</a><a href="#aceites">Aceites</a><a href="#proceso">Proceso</a><a href="#cocina">Cocina</a><a href="../">La Feria</a></div>
- <button class="cartbtn" id="openCart" aria-label="Abrir la cesta">Cesta <span id="count">0</span></button>
+ <button class="cartbtn" id="openCart" aria-label="Abrir mi prerreserva">Prerreserva <span id="count">0</span></button>
 </div></nav>
 
 <header class="hero">
@@ -266,9 +266,9 @@ footer .logo b{color:var(--cr)}
 <section id="aceites">
  <div class="wrap">
   <div class="rv" style="text-align:center;max-width:720px;margin:auto">
-   <div class="kick">Nuestros aceites</div>
+   <div class="kick">Prerreserva de la cosecha 2026/27</div>
    <h2>Tres botellas, <em>tres maneras</em> de sentir la sierra</h2>
-   <p class="lead" style="margin-inline:auto">Cosecha 2026/27. Botella de cristal oscuro para proteger el aceite de la luz. Guárdalo lejos del fuego y gástalo: el aceite no mejora con los años.</p>
+   <p class="lead" style="margin-inline:auto">Prerreserva tus botellas y te las guardamos de la primera tirada. Pagas al recogerlas en nuestro stand de la feria o en Priego. Botella de cristal oscuro para proteger el aceite de la luz.</p>
   </div>
   <div class="prods" id="prods"></div>
  </div>
@@ -327,7 +327,7 @@ footer .logo b{color:var(--cr)}
  <div class="wrap">
   <div class="cols">
    <div><a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#CFA52B"/><path d="M20 8c6 5 8 10 8 14a8 8 0 0 1-16 0c0-4 2-9 8-14z" fill="#26301A"/></svg><b>Only <i>Olive</i></b></a><p style="margin-top:.9rem;max-width:34ch">Aceite de oliva virgen extra de cosecha temprana. DOP Priego de Córdoba.</p></div>
-   <div><h4>Tienda</h4><ul><li><a href="#aceites">Picudo Cosecha Temprana</a></li><li><a href="#aceites">Hojiblanca Suave</a></li><li><a href="#aceites">Coupage Subbética</a></li><li><a href="#aceites">Pack de feria</a></li></ul></div>
+   <div><h4>Prerreserva</h4><ul><li><a href="#aceites">Picudo Cosecha Temprana</a></li><li><a href="#aceites">Hojiblanca Suave</a></li><li><a href="#aceites">Coupage Subbética</a></li><li><a href="#aceites">Pack de feria</a></li></ul></div>
    <div><h4>Conócenos</h4><ul><li><a href="#historia">Historia</a></li><li><a href="#territorio">Territorio</a></li><li><a href="#proceso">Proceso</a></li><li><a href="../">I Feria del Aceite</a></li></ul></div>
    <div><h4>Contacto</h4><ul><li>Onlyolive@gmail.com</li><li>Instagram · @onlyolive.aove</li><li>TikTok · @onlyolive.aove</li><li>Priego de Córdoba</li></ul></div>
   </div>
@@ -337,13 +337,19 @@ footer .logo b{color:var(--cr)}
 
 <div class="drawer" id="drawer" aria-hidden="true">
  <div class="bg" data-close></div>
- <aside role="dialog" aria-label="Tu cesta" aria-modal="true">
-  <h3>Tu cesta <button data-close aria-label="Cerrar la cesta">×</button></h3>
+ <aside role="dialog" aria-label="Tu prerreserva" aria-modal="true">
+  <h3>Tu prerreserva <button data-close aria-label="Cerrar">×</button></h3>
+  <p style="font-size:.9rem;opacity:.75;margin-top:.3rem">Te guardamos las botellas y pagas al recogerlas. Sin tarjeta, sin compromiso.</p>
   <div class="lines" id="lines"></div>
   <div class="code"><input id="code" placeholder="Código de descuento" aria-label="Código de descuento"><button id="apply" type="button">Aplicar</button></div>
   <div class="tot" id="tot"></div>
-  <button class="btn" id="checkout" type="button">Finalizar pedido</button>
-  <p class="demo">Tienda online en preparación: todavía no realizamos envíos.</p>
+  <div id="pf" style="display:grid;gap:.6rem;margin-top:1rem">
+   <label style="font-weight:700;font-size:.88rem">Nombre<input id="pn" autocomplete="name" style="display:block;width:100%;margin-top:.25rem;font:inherit;padding:.65rem .8rem;border-radius:10px;border:1.5px solid rgba(38,48,26,.25);background:#fff"></label>
+   <label style="font-weight:700;font-size:.88rem">Email<input id="pe" type="email" autocomplete="email" style="display:block;width:100%;margin-top:.25rem;font:inherit;padding:.65rem .8rem;border-radius:10px;border:1.5px solid rgba(38,48,26,.25);background:#fff"></label>
+   <label style="font-weight:700;font-size:.88rem">Recogida<select id="pr" style="display:block;width:100%;margin-top:.25rem;font:inherit;padding:.65rem .8rem;border-radius:10px;border:1.5px solid rgba(38,48,26,.25);background:#fff"><option>Stand 1 de la Feria del Aceite · 13 de febrero</option><option>En Priego de Córdoba, en nuestra finca</option></select></label>
+  </div>
+  <button class="btn" id="checkout" type="button">Confirmar prerreserva</button>
+  <p class="demo">Pagas al recoger. No pedimos datos de pago.</p>
  </aside>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -373,24 +379,24 @@ const eur=n=>n.toFixed(2).replace('.',',')+' €';
 document.getElementById('prods').innerHTML=P.map(p=>`<article class="prod rv"><div class="stage" style="background:${p.bg}"><span class="tag">${p.tag}</span>${bottle(p)}</div>
 <div class="body"><h3>${p.name}</h3><div class="sub">${p.sub}</div><p>${p.desc}</p>
 <div class="notes">${Object.entries(p.n).map(([k,v])=>`<div class="note"><span>${k}</span><i style="--v:${v}%"></i></div>`).join('')}</div>
-<div class="buy"><div class="price">${eur(p.price)}<small>${eur(p.price*2)} / litro</small></div><button class="btn" data-add="${p.id}">Añadir</button></div></div></article>`).join('');
+<div class="buy"><div class="price">${eur(p.price)}<small>${eur(p.price*2)} / litro</small></div><button class="btn" data-add="${p.id}">Prerreservar</button></div></div></article>`).join('');
 // cesta
 const ALL=[...P,PACK];let cart=JSON.parse(localStorage.getItem('oo-cart')||'{}'),disc=localStorage.getItem('oo-code')==='FERIA10';
 const $=id=>document.getElementById(id);
 function save(){localStorage.setItem('oo-cart',JSON.stringify(cart));localStorage.setItem('oo-code',disc?'FERIA10':'')}
 function render(){const ids=Object.keys(cart).filter(k=>cart[k]>0);$('count').textContent=ids.reduce((a,k)=>a+cart[k],0);
- $('lines').innerHTML=ids.length?ids.map(k=>{const p=ALL.find(x=>x.id===k);return `<div class="line"><b>${p.name}</b><span>${eur(p.price*cart[k])}</span><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Quitar uno">−</button>${cart[k]}<button data-q="${k}" data-d="1" aria-label="Añadir uno">+</button></div></div>`}).join(''):'<p class="empty">Tu cesta está vacía. Empieza por el Picudo, no falla.</p>';
- const sub=ids.reduce((a,k)=>a+ALL.find(x=>x.id===k).price*cart[k],0),d=disc?sub*.1:0,ship=sub-d>=40||sub===0?0:4.95;
- $('tot').innerHTML=`<div><span>Subtotal</span><span>${eur(sub)}</span></div>${disc?`<div style="color:var(--ho);font-weight:700"><span>FERIA10 (−10 %)</span><span>−${eur(d)}</span></div>`:''}<div><span>Envío</span><span>${ship?eur(ship):'Gratis'}</span></div><div class="big"><span>Total</span><span>${eur(sub-d+ship)}</span></div>`;save()}
-function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2200)}
-document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a){cart[a.dataset.add]=(cart[a.dataset.add]||0)+1;render();toast('Añadido a la cesta')}
+ $('lines').innerHTML=ids.length?ids.map(k=>{const p=ALL.find(x=>x.id===k);return `<div class="line"><b>${p.name}</b><span>${eur(p.price*cart[k])}</span><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Quitar uno">−</button>${cart[k]}<button data-q="${k}" data-d="1" aria-label="Añadir uno">+</button></div></div>`}).join(''):'<p class="empty">Aún no has prerreservado nada. Empieza por el Picudo, no falla.</p>';
+ const sub=ids.reduce((a,k)=>a+ALL.find(x=>x.id===k).price*cart[k],0),d=disc?sub*.1:0,ship=0;
+ $('tot').innerHTML=`<div><span>Subtotal</span><span>${eur(sub)}</span></div>${disc?`<div style="color:var(--ho);font-weight:700"><span>FERIA10 (−10 %)</span><span>−${eur(d)}</span></div>`:''}<div class="big"><span>A pagar al recoger</span><span>${eur(sub-d+ship)}</span></div>`;save()}
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),4000)}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a){cart[a.dataset.add]=(cart[a.dataset.add]||0)+1;render();toast('Añadido a tu prerreserva')}
  const q=e.target.closest('[data-q]');if(q){cart[q.dataset.q]=Math.max(0,(cart[q.dataset.q]||0)+ +q.dataset.d);render()}
  if(e.target.closest('[data-close]'))close()});
 const dr=$('drawer');let last;function open(){last=document.activeElement;dr.classList.add('open');dr.setAttribute('aria-hidden','false');setTimeout(()=>dr.querySelector('aside button').focus(),50)}
 function close(){dr.classList.remove('open');dr.setAttribute('aria-hidden','true');last&&last.focus()}
 $('openCart').onclick=open;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open'))close()});
 $('apply').onclick=()=>{const c=$('code').value.trim().toUpperCase();if(c==='FERIA10'){disc=true;toast('Código FERIA10 aplicado: −10 %')}else toast('Ese código no existe. Prueba con FERIA10.');render()};
-$('checkout').onclick=()=>{if(!Object.values(cart).some(v=>v>0)){toast('Añade algún aceite primero');return}cart={};render();close();toast('¡Gracias! La tienda abre pronto: te avisaremos.')};
+$('checkout').onclick=()=>{if(!Object.values(cart).some(v=>v>0)){toast('Prerreserva primero alguna botella');return}const n=$('pn').value.trim(),m=$('pe').value.trim();if(n.length<2){toast('Escribe tu nombre');$('pn').focus();return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){toast('Revisa el email');$('pe').focus();return}const code='OO-'+Math.random().toString(36).slice(2,7).toUpperCase();cart={};render();close();toast(n.split(' ')[0]+', prerreserva '+code+' confirmada. Recogida: '+$('pr').value.split(' · ')[0])};
 $('news').onsubmit=e=>{e.preventDefault();const v=$('nmail').value.trim();$('nmsg').textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'¡Gracias por apuntarte!':'Revisa el email, parece que falta algo.'};
 render();
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
