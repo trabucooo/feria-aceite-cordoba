@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Only Olive · Aceite de oliva virgen extra DOP Priego de Córdoba</title>
 <meta name="description" content="Only Olive: aceite de oliva virgen extra de olivar de montaña en las Sierras Subbéticas, DOP Priego de Córdoba. Picudo, hojiblanca y coupage de cosecha temprana.">
+<meta name="robots" content="noindex">
 <meta name="theme-color" content="#26301A">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -313,14 +314,8 @@ footer .logo b{color:var(--cr)}
  </div>
 </section>
 
-<section>
+<section style="padding-top:0">
  <div class="wrap">
-  <div class="rv" style="text-align:center"><div class="kick">Lo que dicen</div><h2>Gente que <em>ya no vuelve atrás</em></h2></div>
-  <div class="revs">
-   <div class="rev rv"><div class="st">★★★★★</div><p>«Lo probé en tostada y entendí por fin qué es un aceite picante. Ya no compro otro.»</p><small>Opinión de ejemplo · cliente de Córdoba</small></div>
-   <div class="rev rv"><div class="st">★★★★★</div><p>«El hojiblanca en el bizcocho es un antes y un después. Suave pero con mucho sabor.»</p><small>Opinión de ejemplo · cliente de Sevilla</small></div>
-   <div class="rev rv"><div class="st">★★★★☆</div><p>«Lo usamos en el restaurante para terminar platos. Llega rápido y bien embalado.»</p><small>Opinión de ejemplo · restaurante de Málaga</small></div>
-  </div>
   <div class="news rv">
    <div><div class="kick">El cuaderno del olivar</div><h3>Una carta al mes desde la finca</h3><p style="opacity:.85;margin-top:.6rem">Cuándo empieza la cosecha, recetas de temporada y preventas del aceite nuevo antes que nadie.</p></div>
    <div><form id="news"><label for="nmail" style="position:absolute;left:-9999px">Tu email</label><input id="nmail" type="email" placeholder="tu@email.com" autocomplete="email"><button class="btn" type="submit">Suscribirme</button></form><div class="msg" id="nmsg" role="status"></div></div>
@@ -336,10 +331,7 @@ footer .logo b{color:var(--cr)}
    <div><h4>Conócenos</h4><ul><li><a href="#historia">Historia</a></li><li><a href="#territorio">Territorio</a></li><li><a href="#proceso">Proceso</a></li><li><a href="../">I Feria del Aceite</a></li></ul></div>
    <div><h4>Contacto</h4><ul><li>Onlyolive@gmail.com</li><li>Instagram · @onlyolive.aove</li><li>TikTok · @onlyolive.aove</li><li>Priego de Córdoba</li></ul></div>
   </div>
-  <div class="legal" id="creditos">
-   <p><b>Proyecto académico.</b> Only Olive, S.L. es una empresa ficticia creada para un trabajo de clase del Grado Superior en Marketing y Publicidad (equipo: Víctor, Roberto, Alonso y Zayd). Los productos, precios, opiniones, la tienda y el boletín son de demostración: no se vende nada ni se guardan datos.</p>
-   <p><b>Fotografías</b> de Wikimedia Commons con licencia libre: Sierras Subbéticas y cosecha de aceituna, Veinticuatro de Jahén (CC BY-SA 4.0); Priego de Córdoba, Konrad Hädener (CC BY 2.0); flor del olivo, Velq1958 (CC BY-SA 3.0); olivares, Allie_Caulfield (CC BY 2.0); aceitunas recogidas, אליעד מלין (CC BY-SA 4.0); mallas de recogida, Petro Stelte (CC BY-SA 4.0); aceite servido, Emna Mizouni (CC BY-SA 4.0); pan y aceite, T.Tseng (CC BY 2.0); Mezquita-Catedral, Benjamin Smith (CC BY-SA 4.0). Las fotos no muestran fincas ni productos de Only Olive.</p>
-  </div>
+  <div class="legal"><a href="../aviso.html">Aviso legal y créditos</a></div>
  </div>
 </footer>
 
@@ -351,7 +343,7 @@ footer .logo b{color:var(--cr)}
   <div class="code"><input id="code" placeholder="Código de descuento" aria-label="Código de descuento"><button id="apply" type="button">Aplicar</button></div>
   <div class="tot" id="tot"></div>
   <button class="btn" id="checkout" type="button">Finalizar pedido</button>
-  <p class="demo">Tienda de demostración del proyecto: no se realiza ningún pago.</p>
+  <p class="demo">Tienda online en preparación: todavía no realizamos envíos.</p>
  </aside>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -398,8 +390,8 @@ const dr=$('drawer');let last;function open(){last=document.activeElement;dr.cla
 function close(){dr.classList.remove('open');dr.setAttribute('aria-hidden','true');last&&last.focus()}
 $('openCart').onclick=open;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open'))close()});
 $('apply').onclick=()=>{const c=$('code').value.trim().toUpperCase();if(c==='FERIA10'){disc=true;toast('Código FERIA10 aplicado: −10 %')}else toast('Ese código no existe. Prueba con FERIA10.');render()};
-$('checkout').onclick=()=>{if(!Object.values(cart).some(v=>v>0)){toast('Añade algún aceite primero');return}cart={};render();close();toast('¡Pedido de prueba hecho! (tienda de demostración)')};
-$('news').onsubmit=e=>{e.preventDefault();const v=$('nmail').value.trim();$('nmsg').textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'¡Gracias! (boletín de demostración: no guardamos tu email)':'Revisa el email, parece que falta algo.'};
+$('checkout').onclick=()=>{if(!Object.values(cart).some(v=>v>0)){toast('Añade algún aceite primero');return}cart={};render();close();toast('¡Gracias! La tienda abre pronto: te avisaremos.')};
+$('news').onsubmit=e=>{e.preventDefault();const v=$('nmail').value.trim();$('nmsg').textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'¡Gracias por apuntarte!':'Revisa el email, parece que falta algo.'};
 render();
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(x=>io.observe(x));
