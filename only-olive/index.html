@@ -52,7 +52,7 @@ section{padding:clamp(70px,10vw,130px) 0}
 /* hero */
 .hero{position:relative;min-height:min(92vh,820px);display:flex;align-items:flex-end;color:var(--cr);overflow:hidden}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,26,12,.15) 0%,rgba(20,26,12,.2) 40%,rgba(20,26,12,.88) 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,26,12,.75) 0%,rgba(20,26,12,.25) 60%,rgba(20,26,12,.1) 100%),linear-gradient(180deg,rgba(20,26,12,.1) 0%,rgba(20,26,12,.85) 100%)}
 .hero .wrap{position:relative;z-index:1;padding:0 0 clamp(48px,8vw,96px)}
 .hero h1{font-size:clamp(3rem,8.5vw,7rem);font-weight:300;max-width:12ch}
 .hero h1 b{font-weight:800}
@@ -210,7 +210,8 @@ footer .logo b{color:var(--cr)}
 </div></nav>
 
 <header class="hero">
- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Parque_natural_Sierras_Subb%C3%A9ticas_01.JPG/1920px-Parque_natural_Sierras_Subb%C3%A9ticas_01.JPG" alt="Sierras Subbéticas de Córdoba, tierra de olivar de montaña">
+ <a class="cred" style="z-index:3" href="#creditos">Allie_Caulfield · CC BY 2.0</a>
+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Olivares_en_Ja%C3%A9n.jpg/1920px-Olivares_en_Ja%C3%A9n.jpg" alt="Olivar de montaña en Andalucía">
  <svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><circle cx="100" cy="100" r="96" fill="rgba(38,48,26,.55)" stroke="#CFA52B" stroke-width="1.5"/><text fill="#F6F0DF" font-family="Figtree" font-weight="800" font-size="15" letter-spacing="4.2"><textPath href="#c">DOP PRIEGO DE CÓRDOBA · COSECHA TEMPRANA ·</textPath></text><path d="M100 62c14 12 19 24 19 33a19 19 0 0 1-38 0c0-9 5-21 19-33z" fill="#CFA52B"/></svg>
  <div class="wrap">
   <div class="kick" style="color:var(--or)">Aceite de oliva virgen extra · Sierras Subbéticas</div>
@@ -245,7 +246,7 @@ footer .logo b{color:var(--cr)}
 </section>
 
 <section class="terr" id="territorio">
- <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Olivares_en_Ja%C3%A9n.jpg/1920px-Olivares_en_Ja%C3%A9n.jpg" alt="Olivar de montaña andaluz">
+ <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Parque_natural_Sierras_Subb%C3%A9ticas_01.JPG/1920px-Parque_natural_Sierras_Subb%C3%A9ticas_01.JPG" alt="Sierras Subbéticas de Córdoba">
  <div class="wrap">
   <div class="rv" style="max-width:620px">
    <div class="kick">El territorio</div>
@@ -260,7 +261,7 @@ footer .logo b{color:var(--cr)}
    <p style="margin-top:1rem;font-size:.95rem;opacity:.85">La reina aquí es la <b style="color:var(--or)">picudo</b>, la aceituna «picúa» de la Subbética: puntiaguda, delicada y con un frutado dulce a manzana y almendra.</p>
   </div>
  </div>
- <a class="cred" style="z-index:3" href="#creditos">Allie_Caulfield · CC BY 2.0</a>
+ <a class="cred" style="z-index:3" href="#creditos">Veinticuatro de Jahén · CC BY-SA 4.0</a>
 </section>
 
 <section id="aceites">
@@ -366,7 +367,7 @@ const P=[
  {id:'hoji',name:'Hojiblanca',sub:'Suave y dulce · 500 ml',tag:'Para repostería',price:12.5,label:'#F6F0DF',band:'#6F8A3A',glass:'#24300F',
   desc:'Hojiblanca de nuestras fincas más altas. Notas de alcachofa, plátano verde y un final dulce. Ideal para bizcochos, pescados y mayonesas.',
   n:{Frutado:70,Amargo:30,Picante:35},bg:'linear-gradient(160deg,#F4EFDF,#E3D7AE)'},
- {id:'coupage',name:'Coupage Subbética',sub:'Picudo · hojiblanca · picual · 500 ml',tag:'Para todo',price:11.9,label:'#B5432F',band:'#CFA52B',glass:'#1E2A12',
+ {id:'coupage',name:'Coupage Subbética',short:'Coupage',sub:'Picudo · hojiblanca · picual · 500 ml',tag:'Para todo',price:11.9,label:'#B5432F',band:'#CFA52B',glass:'#1E2A12',
   desc:'Las tres variedades de la DOP en equilibrio. Tomatera, hierba y un toque de pimienta. El aceite del día a día que da gusto gastar.',
   n:{Frutado:78,Amargo:45,Picante:50},bg:'linear-gradient(160deg,#F2E3D7,#E3C2A6)'}];
 const PACK={id:'pack',name:'Pack de feria',price:22.5};
@@ -377,7 +378,7 @@ function bottle(p){return `<svg viewBox="0 0 120 300" aria-hidden="true"><defs><
 <rect x="28" y="140" width="64" height="104" fill="${p.label}"/><rect x="28" y="140" width="64" height="8" fill="${p.band}"/><rect x="28" y="236" width="64" height="8" fill="${p.band}"/>
 <path d="M60 156c6 5 8 10 8 14a8 8 0 0 1-16 0c0-4 2-9 8-14z" fill="${p.band}"/>
 <text x="60" y="198" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="12" fill="${p.label==='#F6F0DF'?'#26301A':'#F6F0DF'}">Only Olive</text>
-<text x="60" y="212" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="6.5" letter-spacing="1.2" fill="${p.band}">${p.name.toUpperCase().slice(0,14)}</text>
+<text x="60" y="212" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="6.5" letter-spacing="1.2" fill="${p.band}">${(p.short||p.name).toUpperCase()}</text>
 <text x="60" y="226" text-anchor="middle" font-family="Figtree,sans-serif" font-size="5" letter-spacing=".8" fill="${p.label==='#F6F0DF'?'#26301A':'#F6F0DF'}" opacity=".8">DOP PRIEGO DE CÓRDOBA</text></svg>`}
 const eur=n=>n.toFixed(2).replace('.',',')+' €';
 document.getElementById('prods').innerHTML=P.map(p=>`<article class="prod rv"><div class="stage" style="background:${p.bg}"><span class="tag">${p.tag}</span>${bottle(p)}</div>
