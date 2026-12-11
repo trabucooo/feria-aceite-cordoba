@@ -3,335 +3,320 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Only Olive · Aceite de oliva virgen extra DOP Priego de Córdoba</title>
-<meta name="description" content="Only Olive: aceite de oliva virgen extra de olivar de montaña en las Sierras Subbéticas, DOP Priego de Córdoba. Picudo, hojiblanca y coupage de cosecha temprana.">
+<title>Only Olive · Aceite de la sierra de Córdoba que pica (y eso es bueno)</title>
+<meta name="description" content="Only Olive: aceite de oliva virgen extra de cosecha temprana, olivo picudo de las Sierras Subbéticas. DOP Priego de Córdoba. Prerreserva tus botellas.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#26301A">
+<meta name="theme-color" content="#F7ECDD">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,300;1,9..144,400&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght,SOFT@9..144,900,100&display=swap" rel="stylesheet">
 <style>
-:root{--ol:#26301A;--ol2:#323F22;--or:#CFA52B;--or2:#E9C65A;--cr:#F6F0DF;--cr2:#EFE6CD;--ho:#6F8A3A;--ro:#B5432F;--r:16px;
---W:'https://upload.wikimedia.org/wikipedia/commons/thumb/'}
+:root{--ink:#26301A;--bg:#F7ECDD;--paper:#FBF5EC;--lime:#C6E27A;--sun:#F3CF55;--red:#D9583B;--sage:#9DB36B;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:Figtree,system-ui,sans-serif;color:var(--ol);background:var(--cr);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'DM Mono',ui-monospace,monospace;color:var(--ink);background:var(--bg);font-size:15.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.015em}
-h2{font-size:clamp(2.1rem,4.8vw,3.6rem)}
-h2 em,h1 em{font-style:italic;font-weight:300;color:var(--or)}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.kick{font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800;color:var(--ho);margin-bottom:.9rem}
-.dark{background:var(--ol);color:var(--cr)}.dark .kick{color:var(--or)}
-section{padding:clamp(70px,10vw,130px) 0}
-.lead{font-size:1.15rem;max-width:58ch;margin-top:1.1rem;opacity:.88}
-.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--or);color:var(--ol);text-decoration:none;padding:.95rem 1.6rem;border-radius:999px;border:0;font:inherit;font-weight:800;cursor:pointer;transition:background .15s,transform .15s}
-.btn:hover{background:var(--or2);transform:translateY(-1px)}
-.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
-.btn.line:hover{color:var(--or)}
-:focus-visible{outline:3px solid var(--or);outline-offset:3px}
-.photo{position:relative;overflow:hidden;border-radius:var(--r)}
-.photo img{width:100%;height:100%;object-fit:cover}
-.cred{position:absolute;right:8px;bottom:6px;font-size:.64rem;color:#fff;opacity:.75;text-shadow:0 1px 2px #000;text-decoration:none}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:.95}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+section{padding:clamp(70px,10vw,140px) 0}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:.8rem}
+.eyebrow:before,.eyebrow:after{content:"✺";font-size:1rem}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:inherit;font-weight:500;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);border-radius:999px;padding:.85rem 1.8rem;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.pill:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.pill:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.pill.lime{background:var(--lime)}.pill.sun{background:var(--sun)}
+:focus-visible{outline:3px dashed var(--red);outline-offset:4px}
 
-/* top bar + nav */
-.top{background:var(--or);color:var(--ol);text-align:center;font-size:.86rem;font-weight:700;padding:.45rem 1rem}
-.top a{font-weight:800}
-.nav{position:sticky;top:0;z-index:40;background:rgba(246,240,223,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(38,48,26,.1)}
-.nav .wrap{display:flex;align-items:center;height:68px;gap:1.4rem}
-.logo{display:flex;align-items:center;gap:.55rem;text-decoration:none}
-.logo svg{width:34px;height:34px}
-.logo b{font-family:Fraunces;font-weight:800;font-size:1.45rem;letter-spacing:-.02em}
-.logo b i{font-style:italic;font-weight:300;color:var(--ho)}
-.menu{display:flex;gap:1.5rem;margin-left:auto;font-weight:600;font-size:.95rem}
-.menu a{text-decoration:none;opacity:.8}.menu a:hover{opacity:1;color:var(--ho)}
-.cartbtn{display:flex;align-items:center;gap:.5rem;background:var(--ol);color:var(--cr);border:0;border-radius:999px;padding:.55rem 1rem;font:inherit;font-weight:700;cursor:pointer}
-.cartbtn span{background:var(--or);color:var(--ol);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.8rem;font-weight:800}
-@media(max-width:900px){.menu{display:none}.cartbtn{margin-left:auto}}
+/* ticker */
+.ticker{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;font-size:.82rem;padding:.55rem 0}
+.ticker div{display:inline-block;animation:tick 38s linear infinite}
+.ticker span{margin:0 1.4rem}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1.5px dashed rgba(38,48,26,.35)}
+.nav .wrap{display:flex;align-items:center;height:74px;gap:2rem}
+.word{font-family:Fraunces,serif;font-weight:900;font-variation-settings:"SOFT" 100;font-size:2rem;letter-spacing:-.03em;text-decoration:none;line-height:1}
+.menu{display:flex;gap:1.8rem;margin-left:auto}
+.menu a{text-decoration:none;font-size:.92rem}.menu a:hover{text-decoration:underline wavy;text-underline-offset:5px}
+.cart{font:inherit;background:none;border:1.5px solid var(--ink);border-radius:999px;padding:.4rem 1rem;cursor:pointer;color:var(--ink)}
+@media(max-width:900px){.menu{display:none}.cart{margin-left:auto}}
 
 /* hero */
-.hero{position:relative;min-height:min(92vh,820px);display:flex;align-items:flex-end;color:var(--cr);overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,26,12,.75) 0%,rgba(20,26,12,.25) 60%,rgba(20,26,12,.1) 100%),linear-gradient(180deg,rgba(20,26,12,.1) 0%,rgba(20,26,12,.85) 100%)}
-.hero .wrap{position:relative;z-index:1;padding:0 0 clamp(48px,8vw,96px)}
-.hero h1{font-size:clamp(3rem,8.5vw,7rem);font-weight:300;max-width:12ch}
-.hero h1 b{font-weight:800}
-.hero p{font-size:clamp(1.05rem,1.7vw,1.3rem);max-width:46ch;margin-top:1.2rem;opacity:.92}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
-.seal{position:absolute;right:clamp(20px,5vw,70px);top:clamp(30px,6vw,70px);z-index:1;width:clamp(110px,13vw,150px);animation:spin 40s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
+.hero{position:relative;height:min(88vh,820px);min-height:520px;overflow:hidden;color:var(--paper)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,25,10,.05) 30%,rgba(20,25,10,.7))}
+.hero .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(40px,7vw,80px)}
+.hero h1{font-size:clamp(3.2rem,8.5vw,7.6rem);max-width:13ch}
+.hero h1 i{color:var(--lime)}
+.hero p{max-width:44ch;margin:1.2rem 0 1.8rem;font-size:1rem}
+.hero .pill{align-self:flex-start}
+.sticker{position:absolute;z-index:2;right:clamp(16px,6vw,90px);top:clamp(20px,6vw,70px);width:clamp(120px,14vw,170px);aspect-ratio:1;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;text-align:center;font-family:'Instrument Serif';font-size:clamp(1.3rem,2vw,1.7rem);line-height:1;transform:rotate(-12deg);border:1.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.sticker small{display:block;font-family:'DM Mono';font-size:.62rem;letter-spacing:.1em;margin-top:.4rem}
 
-.badges{background:var(--ol);color:var(--cr);padding:26px 0}
-.badges .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
-.badges div{display:flex;gap:.8rem;align-items:center;font-size:.95rem}
-.badges b{font-family:Fraunces;font-size:1.9rem;color:var(--or);font-weight:600;line-height:1}
-@media(max-width:820px){.badges .wrap{grid-template-columns:1fr 1fr}}
+/* nuevo (bloque color) */
+.feature{background:var(--lime);border-block:1.5px dashed var(--ink);padding:0}
+.feature .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:2rem;align-items:center;padding:clamp(50px,7vw,90px) 0}
+.feature .txt{text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.2rem}
+.feature h2{font-size:clamp(3rem,6.5vw,5.6rem)}
+.feature p{max-width:34ch}
+.shelf{background:var(--paper);border:1.5px dashed var(--ink);border-radius:var(--r);height:clamp(380px,42vw,520px);display:flex;align-items:flex-end;justify-content:center;gap:clamp(10px,3vw,40px);padding-bottom:28px;position:relative;overflow:hidden}
+.shelf:before{content:"";position:absolute;left:0;right:0;bottom:0;height:28px;background:repeating-linear-gradient(90deg,rgba(38,48,26,.08) 0 2px,transparent 2px 10px)}
+.shelf svg{height:88%;width:auto;filter:drop-shadow(6px 10px 0 rgba(38,48,26,.12));transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.shelf svg:nth-child(2){height:70%}
+.shelf:hover svg:first-child{transform:rotate(-4deg) translateY(-8px)}.shelf:hover svg:nth-child(2){transform:rotate(5deg) translateY(-6px)}
+@media(max-width:860px){.feature .wrap{grid-template-columns:1fr}}
 
-/* historia */
-.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
-.split.rev{grid-template-columns:1fr 1.05fr}
-@media(max-width:900px){.split,.split.rev{grid-template-columns:1fr}}
-.stack{position:relative;height:clamp(360px,46vw,560px)}
-.stack .photo{position:absolute}
-.stack .a{inset:0 18% 14% 0}.stack .b{width:48%;height:52%;right:0;bottom:0;border:8px solid var(--cr)}
-.quote{font-family:Fraunces;font-style:italic;font-weight:300;font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.3;margin-top:1.6rem;padding-left:1.2rem;border-left:3px solid var(--or)}
-.sign{margin-top:.8rem;font-weight:700;font-size:.9rem;color:var(--ho)}
+/* manifiesto */
+.mani{text-align:center}
+.mani .draw{width:180px;margin:0 auto 2rem}
+.big{font-size:clamp(3rem,9vw,8.4rem)}
+.big .l2{display:block;padding-left:clamp(0px,20vw,320px)}
+.big .l1{display:block;padding-right:clamp(0px,14vw,220px)}
 
-/* territorio */
-.terr{position:relative;color:var(--cr);overflow:hidden}
-.terr>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.terr:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,26,12,.92) 0%,rgba(20,26,12,.75) 45%,rgba(20,26,12,.15) 100%);z-index:1}
-.terr .wrap{position:relative;z-index:2}
-.terr .kick{color:var(--or)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,200px));gap:1.6rem;margin-top:2.6rem}
-.facts b{display:block;font-family:Fraunces;font-size:2.6rem;color:var(--or);font-weight:600;line-height:1}
-.facts span{font-size:.92rem;opacity:.85}
-@media(max-width:640px){.facts{grid-template-columns:1fr 1fr}}
-.var{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}
-.var span{border:1px solid rgba(207,165,43,.6);border-radius:999px;padding:.45rem 1rem;font-weight:700;font-size:.9rem}
-.var span.main{background:var(--or);color:var(--ol);border-color:var(--or)}
+/* pasos ilustrados */
+.path{position:relative;display:grid;gap:clamp(60px,9vw,120px);margin-top:3rem}
+.stop{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.stop:nth-child(even) .ill{order:2}
+.ill{display:grid;place-items:center}
+.ill svg{width:min(260px,70%)}
+.stop h3{font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:.6rem}
+.stop p{max-width:38ch}
+.stop .num{font-family:'Instrument Serif';font-size:4rem;line-height:1;color:var(--red)}
+@media(max-width:700px){.stop{grid-template-columns:1fr;text-align:center}.stop:nth-child(even) .ill{order:0}.stop p{margin:auto}}
 
-/* productos */
-.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
-@media(max-width:960px){.prods{grid-template-columns:1fr}}
-.prod{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(38,48,26,.06),0 24px 50px -36px rgba(38,48,26,.5)}
-.prod .stage{height:300px;display:grid;place-items:end center;padding-top:20px;position:relative}
-.prod .stage svg{height:270px;width:auto;filter:drop-shadow(0 18px 18px rgba(0,0,0,.25));transition:transform .3s}
-.prod:hover .stage svg{transform:translateY(-6px) rotate(-2deg)}
-.prod .tag{position:absolute;left:16px;top:16px;background:var(--ol);color:var(--or);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px}
-.prod .body{padding:1.5rem 1.5rem 1.6rem;display:flex;flex-direction:column;flex:1}
-.prod h3{font-size:1.7rem}
-.prod .sub{font-size:.85rem;font-weight:700;color:var(--ho);letter-spacing:.06em;text-transform:uppercase;margin:.3rem 0 .8rem}
-.prod p{font-size:.97rem;opacity:.82}
-.notes{margin:1.1rem 0 1.2rem;display:grid;gap:.45rem}
-.note{display:grid;grid-template-columns:72px 1fr;align-items:center;gap:.7rem;font-size:.82rem;font-weight:700}
-.note i{height:7px;border-radius:9px;background:var(--cr2);position:relative;overflow:hidden}
-.note i:after{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);background:linear-gradient(90deg,var(--ho),var(--or));border-radius:9px}
-.buy{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.price{font-family:Fraunces;font-size:1.9rem;font-weight:600}
-.price small{font-family:Figtree;font-size:.8rem;opacity:.6;font-weight:600;display:block;margin-top:-.2rem}
-.buy .btn{padding:.75rem 1.2rem;background:var(--ol);color:var(--cr)}
-.buy .btn:hover{background:var(--ho)}
+/* tienda */
+.shophead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem}
+.shophead h2{font-size:clamp(2.8rem,6vw,5rem)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.6rem}
+@media(max-width:960px){.grid{grid-template-columns:1fr}}
+.card{border:1.5px solid var(--ink);border-radius:var(--r);overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.card .stage{height:330px;display:grid;place-items:end center;padding-top:24px;border-bottom:1.5px dashed var(--ink);position:relative}
+.card .stage svg{height:300px;width:auto;transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.card:hover .stage svg{transform:rotate(-5deg) translateY(-8px)}
+.card .badge{position:absolute;top:14px;left:14px;background:var(--paper);border:1.5px solid var(--ink);border-radius:999px;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:.25rem .7rem}
+.card .body{padding:1.4rem;display:flex;flex-direction:column;flex:1;gap:.7rem}
+.card h3{font-family:'Instrument Serif';font-weight:400;font-size:2.4rem;line-height:1}
+.card h3 small{display:block;font-family:'DM Mono';font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;margin-top:.4rem;opacity:.75}
+.card p{font-size:.9rem}
+.meter{display:flex;gap:.4rem;flex-wrap:wrap;font-size:.75rem}
+.meter span{border:1.2px solid var(--ink);border-radius:999px;padding:.15rem .6rem}
+.meter b{font-weight:500}
+.buy{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:.6rem}
+.price{font-family:'Instrument Serif';font-size:2.2rem;line-height:1}
+.price small{display:block;font-family:'DM Mono';font-size:.7rem;opacity:.65}
 
-/* proceso */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:3rem}
-@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.steps{grid-template-columns:1fr}}
-.step .photo{aspect-ratio:4/5}
-.step .n{font-family:Fraunces;font-size:3rem;color:var(--or);line-height:1;margin-top:1rem}
-.step h3{font-size:1.35rem;margin-top:.2rem}
-.step p{font-size:.95rem;opacity:.85;margin-top:.4rem}
-.step .ph-ill{aspect-ratio:4/5;border-radius:var(--r);background:var(--ol2);display:grid;place-items:center;border:1px solid rgba(207,165,43,.3)}
+/* usos */
+.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.6rem}
+@media(max-width:900px){.uses{grid-template-columns:1fr}}
+.use{border-radius:var(--r);overflow:hidden;border:1.5px solid var(--ink);background:var(--paper)}
+.use img{width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:1.5px dashed var(--ink)}
+.use div{padding:1.2rem 1.3rem 1.4rem}
+.use h3{font-family:'Instrument Serif';font-weight:400;font-size:2rem;line-height:1}
+.use p{font-size:.9rem;margin-top:.5rem}
 
-/* cocina */
-.recipes{display:grid;grid-template-columns:1.2fr 1fr;gap:1.4rem;margin-top:3rem}
-@media(max-width:900px){.recipes{grid-template-columns:1fr}}
-.rbig{min-height:440px;color:#fff;display:flex;align-items:flex-end;padding:2rem}
-.rbig:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.75));z-index:1}
-.rbig img{position:absolute;inset:0}
-.rbig div{position:relative;z-index:2}
-.rbig h3{font-size:2rem}
-.rlist{display:grid;gap:1rem}
-.rc{background:#fff;border-radius:var(--r);padding:1.3rem 1.4rem;display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:start}
-.rc i{width:56px;height:56px;border-radius:14px;background:var(--cr2);display:grid;place-items:center;font-style:normal;font-size:1.6rem}
-.rc h4{font-family:Fraunces;font-size:1.2rem;font-weight:600}
-.rc p{font-size:.93rem;opacity:.8}
-.rc small{font-weight:800;color:var(--ho);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+/* tierra */
+.land{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+@media(max-width:900px){.land{grid-template-columns:1fr}}
+.land .ph{border-radius:var(--r);overflow:hidden;border:1.5px solid var(--ink);aspect-ratio:5/4}
+.land .ph img{width:100%;height:100%;object-fit:cover}
+.land h2{font-size:clamp(2.8rem,5.5vw,4.6rem)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.facts div{border:1.5px dashed var(--ink);border-radius:16px;padding:.9rem;text-align:center}
+.facts b{display:block;font-family:'Instrument Serif';font-weight:400;font-size:2.4rem;line-height:1}
+.facts span{font-size:.75rem}
 
 /* feria */
-.feria{position:relative;color:var(--cr);overflow:hidden;padding:0}
-.feria>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.feria:before{content:"";position:absolute;inset:0;background:rgba(20,26,12,.78);z-index:1}
-.feria .wrap{position:relative;z-index:2;padding:clamp(80px,11vw,140px) 0;display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center}
-.feria .fl{width:clamp(120px,15vw,180px)}
-@media(max-width:760px){.feria .wrap{grid-template-columns:1fr;text-align:center}.feria .fl{margin:auto}.feria .ctas{justify-content:center}}
-.feria .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
-.feria .date{font-family:Fraunces;font-style:italic;color:var(--or);font-size:1.3rem}
+.feria{background:var(--ink);color:var(--bg);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.feria img{width:100%;height:100%;object-fit:cover;min-height:360px}
+.feria>div{padding:clamp(1.8rem,4vw,3.4rem);display:flex;flex-direction:column;justify-content:center;gap:1.1rem}
+.feria h2{font-size:clamp(2.6rem,4.8vw,4.2rem)}
+.feria h2 i{color:var(--sun)}
+.feria .pill{align-self:flex-start;box-shadow:4px 4px 0 var(--sun)}
+@media(max-width:860px){.feria{grid-template-columns:1fr}}
 
-/* tienda / reviews */
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.6rem}
-@media(max-width:900px){.revs{grid-template-columns:1fr}}
-.rev{background:#fff;border-radius:var(--r);padding:1.5rem}
-.rev .st{color:var(--or);letter-spacing:.1em}
-.rev p{font-family:Fraunces;font-size:1.12rem;margin:.6rem 0 .8rem;line-height:1.4}
-.rev small{font-weight:700;opacity:.7}
-.news{margin-top:4rem;background:var(--ol);color:var(--cr);border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
-@media(max-width:820px){.news{grid-template-columns:1fr}}
-.news h3{font-size:clamp(1.6rem,3vw,2.3rem)}
-.news form{display:flex;gap:.6rem;flex-wrap:wrap}
-.news input{flex:1;min-width:200px;font:inherit;padding:.9rem 1.1rem;border-radius:999px;border:1.5px solid rgba(246,240,223,.3);background:transparent;color:var(--cr)}
-.news input::placeholder{color:rgba(246,240,223,.55)}
-.news .msg{font-size:.9rem;margin-top:.6rem;color:var(--or);min-height:1.3em}
+/* club */
+.club{text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.2rem}
+.club h2{font-size:clamp(2.8rem,6vw,5rem)}
+.club form{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center;margin-top:.6rem}
+.club input{font:inherit;min-width:min(320px,80vw);padding:.85rem 1.2rem;border:1.5px solid var(--ink);border-radius:999px;background:var(--paper)}
+.club .msg{min-height:1.4em;color:var(--red)}
 
-/* cart drawer */
+footer{border-top:1.5px dashed var(--ink);padding:56px 0 30px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem}
+@media(max-width:820px){footer .cols{grid-template-columns:1fr 1fr}}
+footer h4{font-weight:500;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.7rem}
+footer ul{list-style:none;display:grid;gap:.35rem;font-size:.9rem}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.giant{font-family:Fraunces;font-weight:900;font-variation-settings:"SOFT" 100;font-size:clamp(4rem,17vw,15rem);letter-spacing:-.05em;line-height:.85;margin-top:2.4rem;white-space:nowrap}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.78rem;margin-top:1.4rem;opacity:.75}
+
+/* drawer */
 .drawer{position:fixed;inset:0;z-index:80;pointer-events:none}
-.drawer .bg{position:absolute;inset:0;background:rgba(20,26,12,.5);opacity:0;transition:opacity .25s}
-.drawer aside{position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);background:var(--cr);transform:translateX(100%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:1.5rem}
+.drawer .bg{position:absolute;inset:0;background:rgba(38,48,26,.45);opacity:0;transition:opacity .25s}
+.drawer aside{position:absolute;right:0;top:0;bottom:0;width:min(430px,100%);background:var(--bg);border-left:1.5px solid var(--ink);transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:1.5rem;overflow:auto}
 .drawer.open{pointer-events:auto}.drawer.open .bg{opacity:1}.drawer.open aside{transform:none}
-.drawer h3{font-size:1.6rem;display:flex;justify-content:space-between;align-items:center}
-.drawer h3 button{background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ol)}
-.lines{flex:1;overflow:auto;margin-top:1rem;display:grid;gap:.7rem;align-content:start}
-.line{display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;background:#fff;border-radius:12px;padding:.9rem 1rem}
-.line b{font-family:Fraunces;font-weight:600}
-.qty{display:flex;align-items:center;gap:.4rem}
-.qty button{width:28px;height:28px;border-radius:50%;border:1px solid rgba(38,48,26,.2);background:var(--cr);cursor:pointer;font-weight:800;color:var(--ol)}
-.empty{opacity:.6;text-align:center;padding:2rem 0}
-.code{display:flex;gap:.5rem;margin-top:1rem}
-.code input{flex:1;font:inherit;padding:.7rem .9rem;border-radius:10px;border:1.5px solid rgba(38,48,26,.25);background:#fff;text-transform:uppercase}
-.code button{font:inherit;font-weight:800;border:0;border-radius:10px;padding:0 1rem;background:var(--ol);color:var(--cr);cursor:pointer}
-.tot{margin-top:1rem;display:grid;gap:.3rem;font-size:.95rem}
+.drawer h3{font-family:'Instrument Serif';font-weight:400;font-size:2.4rem;display:flex;justify-content:space-between;align-items:center;line-height:1}
+.drawer h3 button{background:none;border:0;font-size:2rem;cursor:pointer;color:var(--ink)}
+.lines{display:grid;gap:.6rem;margin-top:1rem}
+.line{display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;border:1.5px solid var(--ink);border-radius:14px;padding:.8rem 1rem;background:var(--paper)}
+.line b{font-family:'Instrument Serif';font-weight:400;font-size:1.4rem}
+.qty{display:flex;align-items:center;gap:.5rem}
+.qty button{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);background:var(--bg);cursor:pointer;color:var(--ink)}
+.empty{opacity:.7;text-align:center;padding:1.6rem 0}
+.field{display:grid;gap:.3rem;font-size:.82rem;margin-top:.7rem}
+.field input,.field select{font:inherit;padding:.7rem .9rem;border-radius:12px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);width:100%;min-width:0;max-width:100%}
+.code{display:flex;gap:.5rem;margin-top:1rem}.code input{flex:1;text-transform:uppercase}
+.code button{font:inherit;border:1.5px solid var(--ink);border-radius:12px;background:var(--lime);padding:0 1rem;cursor:pointer}
+.tot{margin-top:1rem;display:grid;gap:.25rem;font-size:.9rem}
 .tot div{display:flex;justify-content:space-between}
-.tot .big{font-family:Fraunces;font-size:1.5rem;font-weight:600;border-top:1px solid rgba(38,48,26,.15);padding-top:.5rem;margin-top:.3rem}
-.drawer .btn{width:100%;justify-content:center;margin-top:1rem}
-.demo{font-size:.78rem;opacity:.6;text-align:center;margin-top:.6rem}
-.toast{position:fixed;left:50%;bottom:24px;max-width:90vw;text-align:center;transform:translate(-50%,160px);background:var(--ol);color:var(--cr);padding:.8rem 1.3rem;border-radius:999px;font-weight:700;z-index:90;transition:transform .3s}
+.tot .t{font-family:'Instrument Serif';font-size:1.8rem;border-top:1.5px dashed var(--ink);padding-top:.4rem;margin-top:.3rem}
+.drawer .pill{width:100%;margin-top:1.2rem}
+.note{font-size:.75rem;text-align:center;margin-top:.8rem;opacity:.7}
+.toast{position:fixed;left:50%;bottom:24px;max-width:90vw;text-align:center;transform:translate(-50%,160px);background:var(--sun);border:1.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:.8rem 1.3rem;border-radius:999px;z-index:90;transition:transform .3s cubic-bezier(.3,1.5,.5,1)}
 .toast.show{transform:translate(-50%,0)}
 
-footer{background:#1B2312;color:rgba(246,240,223,.78);padding:60px 0 34px;font-size:.92rem}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
-@media(max-width:820px){footer .cols{grid-template-columns:1fr 1fr}}
-footer h4{color:var(--cr);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.8rem}
-footer ul{list-style:none;display:grid;gap:.4rem}
-footer a{text-decoration:none}footer a:hover{color:var(--or)}
-footer .logo b{color:var(--cr)}
-.legal{margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid rgba(246,240,223,.12);font-size:.78rem;opacity:.8;display:grid;gap:.5rem}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.seal{animation:none}.btn,.prod .stage svg{transition:none}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.draw path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);transition:stroke-dashoffset 1.6s ease}
+.in .draw path,.draw.in path{stroke-dashoffset:0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker div{animation:none}.rv{opacity:1;transform:none;transition:none}.draw path{stroke-dashoffset:0;transition:none}.pill,.shelf svg,.card .stage svg{transition:none}}
 </style>
 </head>
 <body>
 
-<div class="top">Prerreserva tus botellas de la cosecha nueva y recógelas sin colas · <b>FERIA10</b>: −10 % · <a href="../">I Feria del Aceite de Córdoba, 13/02 →</a></div>
+<div class="ticker" aria-hidden="true"><div>
+ <span>✺ Cosecha temprana 2026/27</span><span>✺ Olivo picudo de las Sierras Subbéticas</span><span>✺ DOP Priego de Córdoba</span><span>✺ Si pica, es bueno</span><span>✺ Prerreserva y recoge en la Feria del Aceite, 13/02</span><span>✺ FERIA10: −10 %</span>
+ <span>✺ Cosecha temprana 2026/27</span><span>✺ Olivo picudo de las Sierras Subbéticas</span><span>✺ DOP Priego de Córdoba</span><span>✺ Si pica, es bueno</span><span>✺ Prerreserva y recoge en la Feria del Aceite, 13/02</span><span>✺ FERIA10: −10 %</span>
+</div></div>
 
 <nav class="nav" aria-label="Principal"><div class="wrap">
- <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#26301A"/><path d="M20 8c6 5 8 10 8 14a8 8 0 0 1-16 0c0-4 2-9 8-14z" fill="#CFA52B"/><path d="M20 12c-2 4-3 7-3 10" stroke="#F6F0DF" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".7"/></svg><b>Only <i>Olive</i></b></a>
- <div class="menu"><a href="#historia">Historia</a><a href="#territorio">Territorio</a><a href="#aceites">Aceites</a><a href="#proceso">Proceso</a><a href="#cocina">Cocina</a><a href="../">La Feria</a></div>
- <button class="cartbtn" id="openCart" aria-label="Abrir mi prerreserva">Prerreserva <span id="count">0</span></button>
+ <a class="word" href="#">only olive</a>
+ <div class="menu"><a href="#aceites">Aceites</a><a href="#como">Cómo lo hacemos</a><a href="#usos">Cómo usarlo</a><a href="#tierra">Nuestra tierra</a><a href="../">La Feria</a></div>
+ <button class="cart" id="openCart">Prerreserva [<span id="count">0</span>]</button>
 </div></nav>
 
 <header class="hero">
  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Olivares_en_Ja%C3%A9n.jpg/1920px-Olivares_en_Ja%C3%A9n.jpg" alt="Olivar de montaña en Andalucía">
- <svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><circle cx="100" cy="100" r="96" fill="rgba(38,48,26,.55)" stroke="#CFA52B" stroke-width="1.5"/><text fill="#F6F0DF" font-family="Figtree" font-weight="800" font-size="15" letter-spacing="4.2"><textPath href="#c">DOP PRIEGO DE CÓRDOBA · COSECHA TEMPRANA ·</textPath></text><path d="M100 62c14 12 19 24 19 33a19 19 0 0 1-38 0c0-9 5-21 19-33z" fill="#CFA52B"/></svg>
+ <div class="sticker">Si pica,<br>es bueno<small>POLIFENOLES ✺</small></div>
  <div class="wrap">
-  <div class="kick" style="color:var(--or)">Aceite de oliva virgen extra · Sierras Subbéticas</div>
-  <h1><b>Oro verde</b> <em>de montaña</em></h1>
-  <p>Cultivamos olivos picudos a 600 metros de altura y los molemos el mismo día. El resultado es un aceite verde, intenso y con ese picor que te avisa de que es de verdad.</p>
-  <div class="ctas"><a class="btn" href="#aceites">Descubre nuestros aceites</a><a class="btn line" href="#historia">Nuestra historia</a></div>
+  <h1 class="serif">Aceite de la sierra que <i>pica</i> (y eso es bueno).</h1>
+  <p>Olivo picudo de las Sierras Subbéticas, cogido en verde y molido el mismo día. Para mojar, aliñar y terminar cualquier plato.</p>
+  <a class="pill sun" href="#aceites">Prerreservar botellas</a>
  </div>
 </header>
 
-<div class="badges"><div class="wrap">
- <div><b>DOP</b><span>Priego de Córdoba, desde la finca</span></div>
- <div><b>4 h</b><span>del árbol a la almazara</span></div>
- <div><b>27 °C</b><span>extracción en frío, siempre</span></div>
- <div><b>1</b><span>cosecha al año: la temprana</span></div>
-</div></div>
-
-<section id="historia">
- <div class="wrap split">
-  <div class="stack rv">
-   <div class="photo a"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Priego_de_C%C3%B3rdoba_%2825992045644%29_%28cropped%29.jpg/1280px-Priego_de_C%C3%B3rdoba_%2825992045644%29_%28cropped%29.jpg" alt="Vista de Priego de Córdoba entre olivares"></div>
-   <div class="photo b"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Olea_europaea_flowers_2.jpg/1280px-Olea_europaea_flowers_2.jpg" alt="Flor del olivo en primavera"></div>
+<section class="feature" id="nuevo" aria-labelledby="nuevo-t">
+ <div class="wrap">
+  <div class="txt rv">
+   <div class="eyebrow">Recién llegado de la sierra</div>
+   <h2 class="serif" id="nuevo-t">La cosecha nueva ya está aquí</h2>
+   <p>Picudo para mojar pan y terminar platos. Hojiblanca para cocinar sin miedo. Dos botellas, un mismo olivar.</p>
+   <a class="pill" href="#aceites">Ver los aceites</a>
   </div>
+  <div class="shelf rv" id="shelf"></div>
+ </div>
+</section>
+
+<section class="mani">
+ <div class="wrap rv">
+  <svg class="draw" viewBox="0 0 200 160" fill="none" stroke="#26301A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+   <path d="M30 140 V80 a70 70 0 0 1 140 0 V140" style="--len:420"/><path d="M50 140 V84 a50 50 0 0 1 100 0 V140" style="--len:320"/>
+   <path d="M100 52 c-14 4 -20 22 -16 38 c4 16 20 22 30 10 c10 -14 4 -44 -14 -48 z" style="--len:180"/><path d="M100 52 c4 -10 14 -16 26 -16 c-4 10 -14 16 -26 16" style="--len:80"/>
+   <path d="M100 112 c-4 8 -6 12 -6 15 a6 6 0 0 0 12 0 c0 -3 -2 -7 -6 -15z" style="--len:60"/>
+  </svg>
+  <h2 class="serif big"><span class="l1">Aceite tan verde,</span><span class="l2">que se nota.</span></h2>
+ </div>
+</section>
+
+<section id="como" style="padding-top:0">
+ <div class="wrap">
+  <div class="eyebrow rv" style="justify-content:center">Del olivo a tu pan</div>
+  <div class="path">
+   <div class="stop rv">
+    <div class="ill"><svg class="draw" viewBox="0 0 240 180" fill="none" stroke="#26301A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 160 L70 70 L105 115 L150 40 L230 160 Z" style="--len:700"/><path d="M150 40 l-14 22 l14 -6 l12 8 z" style="--len:120"/><path d="M40 160 c10-16 22-16 30 0 M120 160 c10-18 24-18 34 0 M180 160 c8-14 18-14 26 0" style="--len:200"/><circle cx="200" cy="40" r="16" style="--len:120"/></svg></div>
+    <div><div class="num">01</div><h3>Olivar de montaña</h3><p>Nuestros olivos viven a 600 metros, en las laderas de la Subbética cordobesa. Inviernos fríos y suelo calizo: por eso el aceite sale tan aromático.</p></div>
+   </div>
+   <div class="stop rv">
+    <div class="ill"><svg class="draw" viewBox="0 0 240 180" fill="none" stroke="#26301A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 40 C70 50 120 60 220 30" style="--len:240"/><path d="M60 46 c-10 -20 6 -32 26 -28 c-6 14 -14 24 -26 28z M120 54 c-4 -22 14 -30 32 -22 c-8 12 -18 20 -32 22z M170 44 c4 -20 24 -22 38 -10 c-12 8 -24 12 -38 10z" style="--len:300"/><path d="M80 50 v18 M150 56 v20" style="--len:60"/><ellipse cx="80" cy="96" rx="20" ry="28" style="--len:160"/><ellipse cx="150" cy="104" rx="20" ry="28" style="--len:160"/><path d="M74 84 c2-4 6-6 10-6 M144 92 c2-4 6-6 10-6" style="--len:30"/></svg></div>
+    <div><div class="num">02</div><h3>Cogido en verde</h3><p>Recogemos en octubre, antes que nadie, cuando la aceituna aún está verde. Sale menos aceite, pero con mucho más sabor y más polifenoles.</p></div>
+   </div>
+   <div class="stop rv">
+    <div class="ill"><svg class="draw" viewBox="0 0 240 180" fill="none" stroke="#26301A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M120 20 c-30 40 -44 66 -44 88 a44 44 0 0 0 88 0 c0 -22 -14 -48 -44 -88z" style="--len:380"/><path d="M100 104 c0 14 8 22 20 24" style="--len:60"/><path d="M30 60 h22 M40 50 v20 M190 70 h22 M200 60 v20 M200 140 h16 M208 132 v16" style="--len:120"/></svg></div>
+    <div><div class="num">03</div><h3>Molido el mismo día</h3><p>Menos de cuatro horas del árbol a la almazara y extracción en frío. Sin prisas en el campo, con prisa en el molino.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="aceites" style="background:var(--paper);border-block:1.5px dashed var(--ink)">
+ <div class="wrap">
+  <div class="shophead rv">
+   <div><div class="eyebrow">Prerreserva sin pagar nada</div><h2 class="serif">Elige tu aceite</h2></div>
+   <p style="max-width:40ch">Te guardamos las botellas de la primera tirada. Pagas al recogerlas en el stand 1 de la Feria del Aceite (13/02) o en Priego.</p>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section id="usos">
+ <div class="wrap">
+  <div class="eyebrow rv">Úsalo sin miedo</div>
+  <h2 class="serif rv" style="font-size:clamp(2.8rem,6vw,5rem);margin-top:.6rem">El aceite bueno no se guarda</h2>
+  <div class="uses">
+   <article class="use rv"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bread%2C_olive_oil.jpg/1280px-Bread%2C_olive_oil.jpg" alt="Pan con aceite de oliva virgen extra"><div><h3>Para mojar</h3><p>Pan de pueblo, sal en escamas y Picudo. La forma más fácil de entender por qué pica.</p></div></article>
+   <article class="use rv"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Olive_oil_and_honey.jpg/1280px-Olive_oil_and_honey.jpg" alt="Aceite de oliva virgen extra en un plato"><div><h3>Para terminar</h3><p>Un hilo en crudo sobre el salmorejo, unas lentejas o un helado de vainilla. Sí, helado.</p></div></article>
+   <article class="use rv"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Olive_harvest_in_Israel.JPG/1280px-Olive_harvest_in_Israel.JPG" alt="Aceitunas recién recogidas"><div><h3>Para cocinar</h3><p>Hojiblanca para freír, guisar y hornear. Un bizcocho con aceite queda más jugoso que con mantequilla.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="tierra" style="padding-top:0">
+ <div class="wrap land">
+  <div class="ph rv"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Priego_de_C%C3%B3rdoba_%2825992045644%29_%28cropped%29.jpg/1280px-Priego_de_C%C3%B3rdoba_%2825992045644%29_%28cropped%29.jpg" alt="Priego de Córdoba rodeado de olivares"></div>
   <div class="rv">
-   <div class="kick">Nuestra historia</div>
-   <h2>Tres generaciones <em>mirando al olivo</em></h2>
-   <p class="lead">Only Olive nace en Priego de Córdoba, la ciudad del agua y del barroco, rodeada de olivar de sierra. El abuelo vendía la aceituna a la cooperativa; nosotros decidimos quedarnos con lo mejor de cada cosecha y embotellarlo con nuestro nombre.</p>
-   <p class="lead" style="margin-top:.8rem">Somos pocos, trabajamos fincas pequeñas y no tenemos prisa. Solo hacemos aceite de cosecha temprana, cuando la aceituna aún está verde y el aceite sale con todo su aroma.</p>
-   <p class="quote">«Si te pica en la garganta, no es un defecto. Es el olivo saludándote.»</p>
-   <p class="sign">— La familia de Only Olive</p>
-  </div>
- </div>
-</section>
-
-<section class="terr" id="territorio">
- <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Parque_natural_Sierras_Subb%C3%A9ticas_01.JPG/1920px-Parque_natural_Sierras_Subb%C3%A9ticas_01.JPG" alt="Sierras Subbéticas de Córdoba">
- <div class="wrap">
-  <div class="rv" style="max-width:620px">
-   <div class="kick">El territorio</div>
-   <h2>Olivar de sierra, <em>aceite con carácter</em></h2>
-   <p class="lead">La Denominación de Origen Priego de Córdoba es olivar de montaña: laderas, suelos calizos, inviernos fríos y mucha diferencia de temperatura entre el día y la noche. Por eso sus aceites son tan aromáticos y equilibrados.</p>
-   <div class="facts">
-    <div><b>600 m</b><span>altitud media de nuestras fincas</span></div>
-    <div><b>3</b><span>variedades autorizadas en la DOP</span></div>
-    <div><b>1995</b><span>año de creación de la DOP Priego de Córdoba</span></div>
-   </div>
-   <div class="var"><span class="main">Picudo</span><span>Hojiblanca</span><span>Picual</span></div>
-   <p style="margin-top:1rem;font-size:.95rem;opacity:.85">La reina aquí es la <b style="color:var(--or)">picudo</b>, la aceituna «picúa» de la Subbética: puntiaguda, delicada y con un frutado dulce a manzana y almendra.</p>
-  </div>
- </div>
-</section>
-
-<section id="aceites">
- <div class="wrap">
-  <div class="rv" style="text-align:center;max-width:720px;margin:auto">
-   <div class="kick">Prerreserva de la cosecha 2026/27</div>
-   <h2>Tres botellas, <em>tres maneras</em> de sentir la sierra</h2>
-   <p class="lead" style="margin-inline:auto">Prerreserva tus botellas y te las guardamos de la primera tirada. Pagas al recogerlas en nuestro stand de la feria o en Priego. Botella de cristal oscuro para proteger el aceite de la luz.</p>
-  </div>
-  <div class="prods" id="prods"></div>
- </div>
-</section>
-
-<section class="dark" id="proceso">
- <div class="wrap">
-  <div class="rv"><div class="kick">Del árbol a tu mesa</div><h2>Cuatro pasos, <em>cero atajos</em></h2></div>
-  <div class="steps">
-   <div class="step rv"><div class="photo"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Cosecha_de_aceituna_2018-2019_24J_07.jpg/1280px-Cosecha_de_aceituna_2018-2019_24J_07.jpg" alt="Recogida de aceituna en el olivar"></div><div class="n">01</div><h3>Recogida en verde</h3><p>En octubre, cuando la aceituna cambia de color. Menos rendimiento, mucho más aroma.</p></div>
-   <div class="step rv"><div class="photo"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Olive_harvest_in_Israel.JPG/1280px-Olive_harvest_in_Israel.JPG" alt="Aceitunas recién recogidas"></div><div class="n">02</div><h3>Solo del vuelo</h3><p>Aceituna del árbol, nunca del suelo. Se lleva a la almazara en menos de cuatro horas.</p></div>
-   <div class="step rv"><div class="photo"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Olive-Harvest-Sitia-Lasithi-Crete-Greece.jpg/1280px-Olive-Harvest-Sitia-Lasithi-Crete-Greece.jpg" alt="Mallas de recogida bajo los olivos"></div><div class="n">03</div><h3>Extracción en frío</h3><p>Molienda el mismo día y batido por debajo de 27 °C para no perder ni un aroma.</p></div>
-   <div class="step rv"><div class="photo"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Olive_oil_and_honey.jpg/1280px-Olive_oil_and_honey.jpg" alt="Aceite de oliva virgen extra recién servido"></div><div class="n">04</div><h3>Embotellado a demanda</h3><p>El aceite reposa en depósitos de acero con nitrógeno y se embotella según se vende.</p></div>
-  </div>
- </div>
-</section>
-
-<section id="cocina">
- <div class="wrap">
-  <div class="rv"><div class="kick">En la cocina</div><h2>Úsalo en crudo, <em>úsalo sin miedo</em></h2></div>
-  <div class="recipes">
-   <div class="photo rbig rv"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bread%2C_olive_oil.jpg/1280px-Bread%2C_olive_oil.jpg" alt="Pan con aceite de oliva virgen extra"><div><div class="kick" style="color:var(--or)">El clásico</div><h3>Pan, sal y Only Olive Picudo</h3><p style="opacity:.9;margin-top:.4rem;max-width:40ch">La mejor forma de catar un aceite: pan de pueblo tostado, un hilo generoso y una pizca de sal en escamas.</p></div></div>
-   <div class="rlist">
-    <div class="rc rv"><i>🍅</i><div><small>Hojiblanca · 15 min</small><h4>Salmorejo cordobés</h4><p>Tomate maduro, pan del día anterior, ajo y 150 ml de aceite emulsionado poco a poco. Huevo y jamón por encima.</p></div></div>
-    <div class="rc rv"><i>🧀</i><div><small>Coupage · 5 min</small><h4>Queso de cabra con romero</h4><p>Queso curado de la Subbética en dados, romero fresco y Coupage Subbética. Deja macerar una hora.</p></div></div>
-    <div class="rc rv"><i>🍰</i><div><small>Hojiblanca · 50 min</small><h4>Bizcocho de naranja y AOVE</h4><p>Sustituye la mantequilla por 200 ml de hojiblanca: miga más jugosa y un toque afrutado.</p></div></div>
-    <div class="rc rv"><i>🥗</i><div><small>Picudo · 10 min</small><h4>Remojón de naranja</h4><p>Naranja, bacalao desalado, cebolleta, aceitunas negras y un buen chorro de picudo.</p></div></div>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="feria" id="feria">
- <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/C%C3%B3rdoba_-_Mezquita-Catedral_-_Interior_-_10.jpg/1920px-C%C3%B3rdoba_-_Mezquita-Catedral_-_Interior_-_10.jpg" alt="Arcos de la Mezquita-Catedral de Córdoba">
- <div class="wrap">
-  <img class="fl" src="../assets/logo.svg" alt="Logo de la I Feria del Aceite de Oliva de Córdoba">
-  <div>
-   <div class="date">Sábado 13 de febrero de 2027 · Palacio de Congresos</div>
-   <h2 style="margin-top:.4rem">Organizamos la <em>I Feria del Aceite</em> de Córdoba</h2>
-   <p class="lead">Tres catas gratuitas, ocho productores de cuatro denominaciones de origen, queserías, reposterías y un gran sorteo en directo. Entrada libre.</p>
-   <div class="ctas"><a class="btn" href="../#reserva">Reserva tu cata</a><a class="btn line" href="../">Ver el programa</a></div>
+   <div class="eyebrow">Priego de Córdoba</div>
+   <h2 class="serif" style="margin-top:.6rem">Tres generaciones, un olivar y cero prisas</h2>
+   <p style="margin-top:1.2rem">El abuelo llevaba la aceituna a la cooperativa. Nosotros nos quedamos con lo mejor de cada cosecha y lo embotellamos con nuestro nombre. Somos pocos, trabajamos fincas pequeñas y solo hacemos cosecha temprana.</p>
+   <div class="facts"><div><b>600 m</b><span>de altitud</span></div><div><b>4 h</b><span>del árbol al molino</span></div><div><b>3</b><span>variedades de la DOP</span></div></div>
   </div>
  </div>
 </section>
 
 <section style="padding-top:0">
  <div class="wrap">
-  <div class="news rv">
-   <div><div class="kick">El cuaderno del olivar</div><h3>Una carta al mes desde la finca</h3><p style="opacity:.85;margin-top:.6rem">Cuándo empieza la cosecha, recetas de temporada y preventas del aceite nuevo antes que nadie.</p></div>
-   <div><form id="news"><label for="nmail" style="position:absolute;left:-9999px">Tu email</label><input id="nmail" type="email" placeholder="tu@email.com" autocomplete="email"><button class="btn" type="submit">Suscribirme</button></form><div class="msg" id="nmsg" role="status"></div></div>
+  <div class="feria rv">
+   <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/C%C3%B3rdoba_-_Mezquita-Catedral_-_Interior_-_10.jpg/1280px-C%C3%B3rdoba_-_Mezquita-Catedral_-_Interior_-_10.jpg" alt="Arcos de la Mezquita-Catedral de Córdoba">
+   <div>
+    <div class="eyebrow" style="color:var(--sun)">Sábado 13 de febrero · Córdoba</div>
+    <h2 class="serif">Ven a catarlo a la <i>I Feria del Aceite</i></h2>
+    <p>Tres catas gratis, ocho productores y un sorteo en directo, junto a la Mezquita. Recoge allí tu prerreserva sin colas.</p>
+    <a class="pill sun" href="../">Ver la feria</a>
+   </div>
   </div>
+ </div>
+</section>
+
+<section class="club" style="padding-top:0">
+ <div class="wrap club rv">
+  <div class="eyebrow">El club del olivar</div>
+  <h2 class="serif">Una carta al mes desde la finca</h2>
+  <p style="max-width:46ch">Cuándo empieza la cosecha, recetas de temporada y preventas del aceite nuevo antes que nadie.</p>
+  <form id="news"><label for="nmail" style="position:absolute;left:-9999px">Tu email</label><input id="nmail" type="email" placeholder="tu@email.com" autocomplete="email"><button class="pill lime" type="submit">Apuntarme</button></form>
+  <div class="msg" id="nmsg" role="status"></div>
  </div>
 </section>
 
 <footer>
  <div class="wrap">
   <div class="cols">
-   <div><a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#CFA52B"/><path d="M20 8c6 5 8 10 8 14a8 8 0 0 1-16 0c0-4 2-9 8-14z" fill="#26301A"/></svg><b>Only <i>Olive</i></b></a><p style="margin-top:.9rem;max-width:34ch">Aceite de oliva virgen extra de cosecha temprana. DOP Priego de Córdoba.</p></div>
-   <div><h4>Prerreserva</h4><ul><li><a href="#aceites">Picudo Cosecha Temprana</a></li><li><a href="#aceites">Hojiblanca Suave</a></li><li><a href="#aceites">Coupage Subbética</a></li><li><a href="#aceites">Pack de feria</a></li></ul></div>
-   <div><h4>Conócenos</h4><ul><li><a href="#historia">Historia</a></li><li><a href="#territorio">Territorio</a></li><li><a href="#proceso">Proceso</a></li><li><a href="../">I Feria del Aceite</a></li></ul></div>
-   <div><h4>Contacto</h4><ul><li>Onlyolive@gmail.com</li><li>Instagram · @onlyolive.aove</li><li>TikTok · @onlyolive.aove</li><li>Priego de Córdoba</li></ul></div>
+   <div><p style="max-width:36ch">Aceite de oliva virgen extra de cosecha temprana. Olivo picudo de las Sierras Subbéticas. DOP Priego de Córdoba.</p></div>
+   <div><h4>Aceites</h4><ul><li><a href="#aceites">Picudo</a></li><li><a href="#aceites">Hojiblanca</a></li><li><a href="#aceites">Coupage</a></li></ul></div>
+   <div><h4>Nosotros</h4><ul><li><a href="#como">Cómo lo hacemos</a></li><li><a href="#tierra">Nuestra tierra</a></li><li><a href="../">La Feria</a></li></ul></div>
+   <div><h4>Hola</h4><ul><li>Onlyolive@gmail.com</li><li>Instagram @onlyolive.aove</li><li>TikTok @onlyolive.aove</li></ul></div>
   </div>
-  <div class="legal"><a href="../aviso.html">Aviso legal y créditos</a></div>
+  <div class="giant" aria-hidden="true">only olive</div>
+  <div class="legal"><span>Priego de Córdoba</span><a href="../aviso.html">Aviso legal y créditos</a></div>
  </div>
 </footer>
 
@@ -339,68 +324,63 @@ footer .logo b{color:var(--cr)}
  <div class="bg" data-close></div>
  <aside role="dialog" aria-label="Tu prerreserva" aria-modal="true">
   <h3>Tu prerreserva <button data-close aria-label="Cerrar">×</button></h3>
-  <p style="font-size:.9rem;opacity:.75;margin-top:.3rem">Te guardamos las botellas y pagas al recogerlas. Sin tarjeta, sin compromiso.</p>
+  <p style="font-size:.85rem;margin-top:.5rem">Te guardamos las botellas y pagas al recogerlas. Sin tarjeta, sin compromiso.</p>
   <div class="lines" id="lines"></div>
-  <div class="code"><input id="code" placeholder="Código de descuento" aria-label="Código de descuento"><button id="apply" type="button">Aplicar</button></div>
+  <div class="code field"><input id="code" placeholder="Código" aria-label="Código de descuento"><button id="apply" type="button">Aplicar</button></div>
   <div class="tot" id="tot"></div>
-  <div id="pf" style="display:grid;gap:.6rem;margin-top:1rem">
-   <label style="font-weight:700;font-size:.88rem">Nombre<input id="pn" autocomplete="name" style="display:block;width:100%;margin-top:.25rem;font:inherit;padding:.65rem .8rem;border-radius:10px;border:1.5px solid rgba(38,48,26,.25);background:#fff"></label>
-   <label style="font-weight:700;font-size:.88rem">Email<input id="pe" type="email" autocomplete="email" style="display:block;width:100%;margin-top:.25rem;font:inherit;padding:.65rem .8rem;border-radius:10px;border:1.5px solid rgba(38,48,26,.25);background:#fff"></label>
-   <label style="font-weight:700;font-size:.88rem">Recogida<select id="pr" style="display:block;width:100%;margin-top:.25rem;font:inherit;padding:.65rem .8rem;border-radius:10px;border:1.5px solid rgba(38,48,26,.25);background:#fff"><option>Stand 1 de la Feria del Aceite · 13 de febrero</option><option>En Priego de Córdoba, en nuestra finca</option></select></label>
-  </div>
-  <button class="btn" id="checkout" type="button">Confirmar prerreserva</button>
-  <p class="demo">Pagas al recoger. No pedimos datos de pago.</p>
+  <label class="field">Nombre<input id="pn" autocomplete="name"></label>
+  <label class="field">Email<input id="pe" type="email" autocomplete="email"></label>
+  <label class="field">Recogida<select id="pr"><option>Stand 1 de la Feria del Aceite · 13 de febrero</option><option>En Priego de Córdoba, en nuestra finca</option></select></label>
+  <button class="pill sun" id="checkout" type="button">Confirmar prerreserva</button>
+  <p class="note">Pagas al recoger. No pedimos datos de pago.</p>
  </aside>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 const P=[
- {id:'picudo',name:'Picudo',sub:'Cosecha temprana · 500 ml',tag:'Más vendido',price:14.9,label:'#26301A',band:'#CFA52B',glass:'#1E2A12',
-  desc:'Monovarietal de picudo recogido en verde. Frutado intenso a hierba recién cortada, manzana verde y almendra. Amargo y picante elegantes.',
-  n:{Frutado:88,Amargo:55,Picante:65},bg:'linear-gradient(160deg,#E8EED8,#C9D6A6)'},
- {id:'hoji',name:'Hojiblanca',sub:'Suave y dulce · 500 ml',tag:'Para repostería',price:12.5,label:'#F6F0DF',band:'#6F8A3A',glass:'#24300F',
-  desc:'Hojiblanca de nuestras fincas más altas. Notas de alcachofa, plátano verde y un final dulce. Ideal para bizcochos, pescados y mayonesas.',
-  n:{Frutado:70,Amargo:30,Picante:35},bg:'linear-gradient(160deg,#F4EFDF,#E3D7AE)'},
- {id:'coupage',name:'Coupage Subbética',short:'Coupage',sub:'Picudo · hojiblanca · picual · 500 ml',tag:'Para todo',price:11.9,label:'#B5432F',band:'#CFA52B',glass:'#1E2A12',
-  desc:'Las tres variedades de la DOP en equilibrio. Tomatera, hierba y un toque de pimienta. El aceite del día a día que da gusto gastar.',
-  n:{Frutado:78,Amargo:45,Picante:50},bg:'linear-gradient(160deg,#F2E3D7,#E3C2A6)'}];
-const PACK={id:'pack',name:'Pack de feria',price:22.5};
-function bottle(p){return `<svg viewBox="0 0 120 300" aria-hidden="true"><defs><linearGradient id="g${p.id}" x1="0" x2="1"><stop offset="0" stop-color="${p.glass}"/><stop offset=".35" stop-color="#3B4A26"/><stop offset=".55" stop-color="${p.glass}"/><stop offset="1" stop-color="#0F150A"/></linearGradient></defs>
-<rect x="47" y="6" width="26" height="30" rx="3" fill="#CFA52B"/><rect x="47" y="30" width="26" height="6" fill="#A8831C"/>
-<path d="M50 36h20v34c0 8 22 18 22 40v172a12 12 0 0 1-12 12H40a12 12 0 0 1-12-12V110c0-22 22-32 22-40z" fill="url(#g${p.id})"/>
-<path d="M36 112c2-12 10-18 14-22" stroke="#fff" stroke-width="3" opacity=".18" fill="none" stroke-linecap="round"/><rect x="34" y="118" width="5" height="150" rx="2.5" fill="#fff" opacity=".12"/>
-<rect x="28" y="140" width="64" height="104" fill="${p.label}"/><rect x="28" y="140" width="64" height="8" fill="${p.band}"/><rect x="28" y="236" width="64" height="8" fill="${p.band}"/>
-<path d="M60 156c6 5 8 10 8 14a8 8 0 0 1-16 0c0-4 2-9 8-14z" fill="${p.band}"/>
-<text x="60" y="198" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="12" fill="${p.label==='#F6F0DF'?'#26301A':'#F6F0DF'}">Only Olive</text>
-<text x="60" y="212" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="6.5" letter-spacing="1.2" fill="${p.band}">${(p.short||p.name).toUpperCase()}</text>
-<text x="60" y="226" text-anchor="middle" font-family="Figtree,sans-serif" font-size="5" letter-spacing=".8" fill="${p.label==='#F6F0DF'?'#26301A':'#F6F0DF'}" opacity=".8">DOP PRIEGO DE CÓRDOBA</text></svg>`}
+ {id:'picudo',name:'Picudo',sub:'Para mojar y terminar · 500 ml',badge:'El que pica',price:14.9,label:'#C6E27A',bg:'#E7F2C4',
+  desc:'Monovarietal de picudo cogido en verde. Hierba recién cortada, manzana verde y almendra. Pica al final, como debe ser.',m:['Frutado intenso','Amargo medio','Picante alto']},
+ {id:'hoji',name:'Hojiblanca',sub:'Para cocinar · 500 ml',badge:'El de diario',price:12.5,label:'#F3CF55',bg:'#FAEBB5',
+  desc:'Suave y dulce, con notas de alcachofa y plátano verde. Para freír, guisar, hornear y todo lo demás.',m:['Frutado medio','Amargo suave','Picante suave']},
+ {id:'coupage',name:'Coupage',sub:'Las tres variedades · 500 ml',badge:'Para todo',price:11.9,label:'#D9583B',bg:'#F5CDBF',
+  desc:'Picudo, hojiblanca y picual en equilibrio. Tomatera, hierba y un toque de pimienta. El que da gusto gastar.',m:['Frutado medio','Amargo medio','Picante medio']}];
+function bottle(p,h){const dark=p.id==='coupage';const ink=dark?'#FBF5EC':'#26301A';return `<svg viewBox="0 0 120 320" aria-hidden="true" style="${h?'height:'+h:''}">
+<rect x="46" y="6" width="28" height="30" rx="4" fill="${p.label}" stroke="#26301A" stroke-width="2"/>
+<path d="M49 36h22v38c0 10 24 20 24 44v178a14 14 0 0 1-14 14H39a14 14 0 0 1-14-14V118c0-24 24-34 24-44z" fill="#2C3A1A" stroke="#26301A" stroke-width="2"/>
+<path d="M36 128c2-14 10-20 14-24" stroke="#FBF5EC" stroke-width="3" opacity=".25" fill="none" stroke-linecap="round"/>
+<rect x="25" y="150" width="70" height="130" fill="${p.label}" stroke="#26301A" stroke-width="2"/>
+<text x="60" y="166" text-anchor="middle" font-family="DM Mono" font-size="5.5" letter-spacing=".6" fill="${ink}">«${p.name}»</text>
+<g fill="none" stroke="${ink}" stroke-width="1.6" stroke-linecap="round"><path d="M42 230 V200 a18 18 0 0 1 36 0 V230"/><path d="M60 186 c-7 2 -10 11 -8 19 c2 8 10 11 15 5 c5 -7 2 -22 -7 -24z"/><path d="M60 186 c2 -5 7 -8 13 -8 c-2 5 -7 8 -13 8"/></g>
+<path d="M60 216 c-2 4 -3 6 -3 7.5 a3 3 0 0 0 6 0 c0 -1.5 -1 -3.5 -3 -7.5z" fill="${ink}"/>
+<text x="60" y="252" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="15" letter-spacing="-.5" fill="${ink}">only olive</text>
+<text x="60" y="264" text-anchor="middle" font-family="DM Mono" font-size="4.6" letter-spacing=".5" fill="${ink}">AOVE · DOP PRIEGO DE CÓRDOBA</text>
+<text x="60" y="273" text-anchor="middle" font-family="DM Mono" font-size="4.6" fill="${ink}">500 ml</text></svg>`}
 const eur=n=>n.toFixed(2).replace('.',',')+' €';
-document.getElementById('prods').innerHTML=P.map(p=>`<article class="prod rv"><div class="stage" style="background:${p.bg}"><span class="tag">${p.tag}</span>${bottle(p)}</div>
-<div class="body"><h3>${p.name}</h3><div class="sub">${p.sub}</div><p>${p.desc}</p>
-<div class="notes">${Object.entries(p.n).map(([k,v])=>`<div class="note"><span>${k}</span><i style="--v:${v}%"></i></div>`).join('')}</div>
-<div class="buy"><div class="price">${eur(p.price)}<small>${eur(p.price*2)} / litro</small></div><button class="btn" data-add="${p.id}">Prerreservar</button></div></div></article>`).join('');
-// cesta
-const ALL=[...P,PACK];let cart=JSON.parse(localStorage.getItem('oo-cart')||'{}'),disc=localStorage.getItem('oo-code')==='FERIA10';
+document.getElementById('shelf').innerHTML=bottle(P[0])+bottle(P[1]);
+document.getElementById('grid').innerHTML=P.map(p=>`<article class="card rv"><div class="stage" style="background:${p.bg}"><span class="badge">${p.badge}</span>${bottle(p)}</div>
+<div class="body"><h3>${p.name}<small>${p.sub}</small></h3><p>${p.desc}</p><div class="meter">${p.m.map(x=>`<span>${x}</span>`).join('')}</div>
+<div class="buy"><div class="price">${eur(p.price)}<small>${eur(p.price*2)} / litro</small></div><button class="pill lime" data-add="${p.id}">Prerreservar</button></div></div></article>`).join('');
+let cart=JSON.parse(localStorage.getItem('oo-cart')||'{}'),disc=localStorage.getItem('oo-code')==='FERIA10';
 const $=id=>document.getElementById(id);
 function save(){localStorage.setItem('oo-cart',JSON.stringify(cart));localStorage.setItem('oo-code',disc?'FERIA10':'')}
-function render(){const ids=Object.keys(cart).filter(k=>cart[k]>0);$('count').textContent=ids.reduce((a,k)=>a+cart[k],0);
- $('lines').innerHTML=ids.length?ids.map(k=>{const p=ALL.find(x=>x.id===k);return `<div class="line"><b>${p.name}</b><span>${eur(p.price*cart[k])}</span><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Quitar uno">−</button>${cart[k]}<button data-q="${k}" data-d="1" aria-label="Añadir uno">+</button></div></div>`}).join(''):'<p class="empty">Aún no has prerreservado nada. Empieza por el Picudo, no falla.</p>';
- const sub=ids.reduce((a,k)=>a+ALL.find(x=>x.id===k).price*cart[k],0),d=disc?sub*.1:0,ship=0;
- $('tot').innerHTML=`<div><span>Subtotal</span><span>${eur(sub)}</span></div>${disc?`<div style="color:var(--ho);font-weight:700"><span>FERIA10 (−10 %)</span><span>−${eur(d)}</span></div>`:''}<div class="big"><span>A pagar al recoger</span><span>${eur(sub-d+ship)}</span></div>`;save()}
-function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),4000)}
-document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a){cart[a.dataset.add]=(cart[a.dataset.add]||0)+1;render();toast('Añadido a tu prerreserva')}
+function render(){const ids=Object.keys(cart).filter(k=>cart[k]>0&&P.find(x=>x.id===k));$('count').textContent=ids.reduce((a,k)=>a+cart[k],0);
+ $('lines').innerHTML=ids.length?ids.map(k=>{const p=P.find(x=>x.id===k);return `<div class="line"><b>${p.name}</b><span>${eur(p.price*cart[k])}</span><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Quitar uno">−</button>${cart[k]}<button data-q="${k}" data-d="1" aria-label="Añadir uno">+</button></div></div>`}).join(''):'<p class="empty">Aún no has prerreservado nada.<br>Empieza por el Picudo, no falla.</p>';
+ const sub=ids.reduce((a,k)=>a+P.find(x=>x.id===k).price*cart[k],0),d=disc?sub*.1:0;
+ $('tot').innerHTML=`<div><span>Subtotal</span><span>${eur(sub)}</span></div>${disc?`<div><span>FERIA10 (−10 %)</span><span>−${eur(d)}</span></div>`:''}<div class="t"><span>Al recoger</span><span>${eur(sub-d)}</span></div>`;save()}
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),4000)}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a){cart[a.dataset.add]=(cart[a.dataset.add]||0)+1;render();toast('¡Añadido a tu prerreserva!')}
  const q=e.target.closest('[data-q]');if(q){cart[q.dataset.q]=Math.max(0,(cart[q.dataset.q]||0)+ +q.dataset.d);render()}
  if(e.target.closest('[data-close]'))close()});
 const dr=$('drawer');let last;function open(){last=document.activeElement;dr.classList.add('open');dr.setAttribute('aria-hidden','false');setTimeout(()=>dr.querySelector('aside button').focus(),50)}
 function close(){dr.classList.remove('open');dr.setAttribute('aria-hidden','true');last&&last.focus()}
 $('openCart').onclick=open;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open'))close()});
-$('apply').onclick=()=>{const c=$('code').value.trim().toUpperCase();if(c==='FERIA10'){disc=true;toast('Código FERIA10 aplicado: −10 %')}else toast('Ese código no existe. Prueba con FERIA10.');render()};
+$('apply').onclick=()=>{if($('code').value.trim().toUpperCase()==='FERIA10'){disc=true;toast('FERIA10 aplicado: −10 %')}else toast('Ese código no existe. Prueba con FERIA10.');render()};
 $('checkout').onclick=()=>{if(!Object.values(cart).some(v=>v>0)){toast('Prerreserva primero alguna botella');return}const n=$('pn').value.trim(),m=$('pe').value.trim();if(n.length<2){toast('Escribe tu nombre');$('pn').focus();return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){toast('Revisa el email');$('pe').focus();return}const code='OO-'+Math.random().toString(36).slice(2,7).toUpperCase();cart={};render();close();toast(n.split(' ')[0]+', prerreserva '+code+' confirmada. Recogida: '+$('pr').value.split(' · ')[0])};
-$('news').onsubmit=e=>{e.preventDefault();const v=$('nmail').value.trim();$('nmsg').textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'¡Gracias por apuntarte!':'Revisa el email, parece que falta algo.'};
+$('news').onsubmit=e=>{e.preventDefault();$('nmsg').textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('nmail').value.trim())?'¡Bienvenido al club!':'Revisa el email, parece que falta algo.'};
 render();
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
-document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,.draw').forEach(x=>io.observe(x));
 </script>
 </body>
 </html>
