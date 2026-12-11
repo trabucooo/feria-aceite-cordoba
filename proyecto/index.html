@@ -52,7 +52,15 @@ main{padding:48px clamp(20px,5vw,72px) 80px;max-width:1000px;width:100%}
 .cover{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
 .cover h1{font-family:'Instrument Serif';font-weight:400;font-size:clamp(2.9rem,5.6vw,4.6rem);line-height:.98;letter-spacing:-.015em;margin:12px 0 20px}
 .cover .lead{font-size:1.125rem;color:var(--ink2);max-width:46ch}
-.cover-i img{border-radius:var(--r)}
+.cover-i{position:relative;margin:0}
+.cover-i img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);background:#D9CBB4}
+.cover-i figcaption{font-size:.75rem;color:var(--ink2);margin-top:8px}
+.tick{position:absolute;left:-28px;bottom:56px;background:var(--lime);color:var(--ink);border-radius:var(--r);padding:18px 22px;display:flex;flex-direction:column;gap:2px;min-width:210px;box-shadow:0 10px 30px rgba(38,48,26,.18);animation:tickin .7s .25s cubic-bezier(.2,.8,.2,1) both}
+.tick b{font-family:'Instrument Serif';font-weight:400;font-size:3rem;line-height:1;letter-spacing:-.01em}
+.tick span{font-size:.875rem;line-height:1.35}
+@keyframes tickin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:1100px){.cover-i img{aspect-ratio:4/3}.tick{left:16px;bottom:44px}}
+@media(prefers-reduced-motion:reduce){.tick{animation:none}}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;margin:28px 0;border-top:1px solid var(--line);padding-top:20px}
 .facts dt{font-size:.8125rem;font-weight:600;color:var(--ink2)}.facts dd{font-size:.9375rem}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
@@ -147,6 +155,9 @@ footer{font-size:.8125rem;color:var(--ink2);margin-top:40px}
 .view.enter{animation:vin .5s cubic-bezier(.2,.8,.2,1)}
 @keyframes vin{from{opacity:0;transform:translateY(16px)}}
 .vh .chips{position:sticky;top:64px;z-index:5;background:var(--bg);padding:12px 0;margin:8px 0 -12px}
+.prose h3[id]{scroll-margin-top:84px}
+@media(max-width:700px){.vh .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.vh .chips::-webkit-scrollbar{display:none}.vh .chips a{white-space:nowrap;flex:none}.top{gap:10px;padding:0 16px}.top .brand{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+@media(max-width:420px){.step{display:none}.top .brand{font-size:1.1rem}}
 .chips a.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .track i,.stack i{transform-origin:left center;transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
 .chart.in .track i,.chart.in .stack i{transform:none}
@@ -203,7 +214,7 @@ footer{font-size:.8125rem;color:var(--ink2);margin-top:40px}
   <dl class="facts"><div><dt>Fecha</dt><dd>Sábado 13 de febrero de 2027</dd></div><div><dt>Horario</dt><dd>De 10:00 a 20:00</dd></div><div><dt>Lugar</dt><dd>Palacio de Congresos, C. Torrijos 10</dd></div><div><dt>Equipo</dt><dd>Víctor, Roberto, Alonso y Zayd</dd></div></dl>
   <div class="cta"><a class="btn" href="#s1">Empezar por el resumen</a><a class="btn ghost" href="#entregables">Ver los entregables</a></div>
  </div>
- <figure class="cover-i"><img src="img/portada.jpg" alt="Portada del proyecto con el logotipo de la feria"></figure>
+ <figure class="cover-i"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/C%C3%B3rdoba_-_Mezquita-Catedral_-_Interior_-_10.jpg/1280px-C%C3%B3rdoba_-_Mezquita-Catedral_-_Interior_-_10.jpg" alt="Arcos de la Mezquita-Catedral de Córdoba"><div class="tick"><span>Sábado</span><b>13.02.27</b><span>Palacio de Congresos<br>Córdoba, entrada libre</span></div><figcaption>Mezquita-Catedral de Córdoba. Foto: Wikimedia Commons</figcaption></figure>
 </div>
 <div class="today on-dark" id="today"></div>
 <h2 class="h2">Todo el proyecto, en un sitio</h2>
@@ -257,7 +268,7 @@ function arm(v){v.querySelectorAll('.chart').forEach(c=>{c.classList.remove('in'
 const prog=document.getElementById('prog');addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;prog.style.transform='scaleX('+(h>0?scrollY/h:0)+')'},{passive:true});
 // subapartado activo
 let spyObs;function spy(v){spyObs&&spyObs.disconnect();const chips=[...v.querySelectorAll('.chips a')];if(!chips.length)return;
- spyObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){chips.forEach(c=>c.classList.toggle('on',c.dataset.sub===e.target.id));const a=v.querySelector('.chips a.on');a&&a.scrollIntoView({block:'nearest',inline:'nearest'})}}),{rootMargin:'-70px 0px -60% 0px'});
+ spyObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){chips.forEach(c=>c.classList.toggle('on',c.dataset.sub===e.target.id));const a=v.querySelector('.chips a.on'),w=a&&a.parentElement;if(w&&w.scrollWidth>w.clientWidth)w.scrollTo({left:a.offsetLeft-16,behavior:'smooth'})}}),{rootMargin:'-70px 0px -60% 0px'});
  chips.forEach(c=>{const h=document.getElementById(c.dataset.sub);h&&spyObs.observe(h)})}
 // flechas del teclado
 addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select')||document.getElementById('lb').classList.contains('open'))return;const v=views.find(x=>!x.hidden);if(!v)return;
