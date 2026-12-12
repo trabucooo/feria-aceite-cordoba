@@ -260,8 +260,8 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline;color:var
 
 <section id="cordoba" style="padding-bottom:0">
  <div class="wrap">
-  <h2>Una feria con sabor a tierra</h2>
-  <p class="lead">Del olivar de montaña de la Subbética al corazón de Córdoba, junto a la Mezquita. Esto es lo que vas a vivir el 13 de febrero.</p>
+  <h2>De la Subbética a la Mezquita</h2>
+  <p class="lead">El aceite del olivar de montaña llega al centro de Córdoba, junto a la Mezquita. Esto es lo que vas a vivir el 13 de febrero.</p>
   <div class="pics">
    <div class="pic big"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/C%C3%B3rdoba_-_Mezquita-Catedral_-_Interior_-_10.jpg/1280px-C%C3%B3rdoba_-_Mezquita-Catedral_-_Interior_-_10.jpg" alt="Arcos de herradura de la Mezquita-Catedral de Córdoba"><span>Junto a la Mezquita<small>El Palacio de Congresos está enfrente</small></span></div>
    <div class="pic"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Cosecha_de_aceituna_2018-2019_24J_07.jpg/1280px-Cosecha_de_aceituna_2018-2019_24J_07.jpg" alt="Cosecha de aceituna en un olivar andaluz"><span>Aceite de la cosecha nueva<small>Productores de 4 DOP</small></span></div>
@@ -286,7 +286,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline;color:var
   </div>
   <ul class="tl" id="tl">
    <li data-k="acto"><span class="h">10:00</span><div><b>Apertura de puertas</b><small>Acogida, registro y photocall «Arco de oro» en la entrada.</small></div></li>
-   <li data-k="acto"><span class="h">10:30</span><div><b>Inauguración <span class="pill">En directo</span></b><small>Bienvenida de Only Olive y corte de cinta.</small></div></li>
+   <li data-k="acto"><span class="h">10:30</span><div><b>Inauguración <span class="pill">En directo</span></b><small>Bienvenida de Only Olive y del Ayuntamiento de Córdoba (por confirmar) y corte de cinta.</small></div></li>
    <li data-k="cata"><span class="h">11:00</span><div><b>Taller de cata 1: aceites frutados <span class="pill">Con reserva</span></b><small>Sala San Zoilo, 45 minutos, 100 plazas.</small></div></li>
    <li data-k="feria"><span class="h">12:00</span><div><b>Productores y degustación libre</b><small>Recorre los 8 stands y prueba aceites, quesos y dulces, hasta las 14:00.</small></div></li>
    <li data-k="cata"><span class="h">13:00</span><div><b>Taller de cata 2: maridaje con queso <span class="pill">Con reserva</span></b><small>Sala San Zoilo, 45 minutos, 100 plazas. En directo en Instagram.</small></div></li>
@@ -341,20 +341,22 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline;color:var
   </div>
   <form id="form" novalidate>
    <div id="fields">
-    <h3>Inscripción a un taller</h3>
+    <h3>Reserva tu plaza</h3>
     <div class="f"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" autocomplete="name" required><span class="err" id="e-nombre"></span></div>
     <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><span class="err" id="e-email"></span></div>
-    <div class="f"><label for="taller">Taller</label>
+    <div class="f"><label for="taller">¿A qué vienes?</label>
      <select id="taller" name="taller" required>
       <option value="1">Taller 1, aceites frutados, 11:00</option>
       <option value="2">Taller 2, maridaje con queso, 13:00</option>
       <option value="3">Taller 3, aceite en repostería, 16:00</option>
+      <option value="0">Solo visitar la feria (sin taller)</option>
      </select></div>
     <div class="f"><label for="personas">Personas</label>
      <select id="personas" name="personas"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
     <label class="chk"><input type="checkbox" id="rgpd" required><span>Acepto que Only Olive use mis datos para gestionar la reserva y enviarme información de la feria. Puedo darme de baja cuando quiera (RGPD).</span></label>
     <span class="err" id="e-rgpd"></span>
     <button class="btn" type="submit">Reservar mi plaza</button>
+    <p style="margin-top:12px;font-size:.8rem;opacity:.7">Versión de prueba del trabajo de clase: la reserva solo se guarda en este navegador. En la feria real este formulario enviaría los datos a un Google Form.</p>
    </div>
    <div class="ok" id="ok" role="status" aria-live="polite">
     <div class="tick">✓</div>
@@ -392,11 +394,11 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline;color:var
    </div>
    <ul class="list" id="list">
     <li data-s="1"><i>1</i><div><b>Only Olive</b><span>AOVE DOP Priego de Córdoba, anfitrión</span></div></li>
-    <li data-s="2"><i>2</i><div><b>Productor invitado</b><span>DOP Baena</span></div></li>
-    <li data-s="3"><i>3</i><div><b>Productor invitado</b><span>DOP Montoro-Adamuz</span></div></li>
-    <li data-s="4"><i>4</i><div><b>Productor invitado</b><span>DOP Aceite de Lucena</span></div></li>
-    <li data-s="5,6" class="q"><i>5 y 6</i><div><b>Queserías artesanas</b><span>Quesos de la provincia para maridar</span></div></li>
-    <li data-s="7,8" class="r"><i>7 y 8</i><div><b>Reposterías con AOVE</b><span>Bizcochos, roscos y dulces hechos con aceite</span></div></li>
+    <li data-s="2"><i>2</i><div><b>Almazara Cerro del Algarrobo</b><span>Baena · DOP Baena</span></div></li>
+    <li data-s="3"><i>3</i><div><b>Olivares Sierra de Adamuz</b><span>DOP Montoro-Adamuz</span></div></li>
+    <li data-s="4"><i>4</i><div><b>Aceites Huerta del Lucero</b><span>Lucena · DOP Aceite de Lucena</span></div></li>
+    <li data-s="5,6" class="q"><i>5 y 6</i><div><b>Quesos La Dehesilla y Quesería Peñón de Zuheros</b><span>Oveja de Los Pedroches y cabra de la Subbética</span></div></li>
+    <li data-s="7,8" class="r"><i>7 y 8</i><div><b>Obrador Las Tendillas y Pastelería Ribera Dulce</b><span>Roscos, pestiños, bizcochos y helado de AOVE</span></div></li>
    </ul>
   </div>
   <div class="brandband on-dark"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Parque_natural_Sierras_Subb%C3%A9ticas_01.JPG/1280px-Parque_natural_Sierras_Subb%C3%A9ticas_01.JPG" alt="Sierras Subbéticas, olivar de montaña"><div><p class="label">Stand 1, anfitrión</p><h3>Only Olive, aceite de la sierra que pica</h3><p>Aceite de cosecha temprana de olivo picudo, DOP Priego de Córdoba. Conoce sus tres aceites y prerreserva tus botellas para recogerlas en la feria.</p><a class="btn" href="only-olive/">Visitar Only Olive</a></div></div>
@@ -441,7 +443,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline;color:var
    <details><summary>¿Cuánta gente cabe?</summary><p>Esperamos unas 300 personas a lo largo del día. Cada taller de cata tiene 100 plazas y se llena por orden de inscripción.</p></details>
    <details><summary>¿Pueden venir niños?</summary><p>Sí, la feria es para todos los públicos. Las catas están pensadas para adultos, pero hay dulces y degustación para toda la familia.</p></details>
    <details><summary>¿Se puede pagar con tarjeta?</summary><p>Sí, en el stand de Only Olive y en la mayoría de los productores.</p></details>
-   <details><summary>¿Cómo participo en el sorteo?</summary><p>Sigue a @onlyolive.aove, comparte tu foto en el «Arco de oro» con #FeriaDelAceiteCordoba y estate atento al directo de las 19:00.</p></details>
+   <details><summary>¿Cómo participo en el sorteo?</summary><p>Hay dos formas y cada persona participa una sola vez. En Instagram, del 30 de enero a las 18:00 del 13 de febrero: sigue a @onlyolive.aove y etiqueta a un amigo en la publicación del sorteo. En la feria: rellena el formulario de contacto del stand de Only Olive. El ganador sale a las 19:00, en directo. <a href="aviso.html#sorteo">Bases completas</a>.</p></details>
   </div>
  </div>
 </section>
@@ -508,10 +510,10 @@ form.addEventListener('submit',e=>{e.preventDefault();
  const a=check('nombre'),b=check('email'),c=document.getElementById('rgpd').checked;
  err('rgpd',c?'':'Marca la casilla para poder reservar.');if(!(a&&b&&c))return;
  const k=document.getElementById('taller').value,p=+document.getElementById('personas').value;
- const r=taken();r[k]=(r[k]||0)+p;localStorage.setItem('feria-reservas',JSON.stringify(r));paint();
+ const r=taken();if(k!=='0')r[k]=(r[k]||0)+p;localStorage.setItem('feria-reservas',JSON.stringify(r));paint();
  const name=document.getElementById('nombre').value.trim().split(' ')[0];
  const t=document.getElementById('taller').selectedOptions[0].textContent;
- document.getElementById('okmsg').textContent=`${name}, te esperamos en el ${t} del sábado 13 de febrero (${p} ${p>1?'personas':'persona'}). Llega 10 minutos antes a la sala San Zoilo.`;
+ document.getElementById('okmsg').textContent=k==='0'?`${name}, te esperamos el sábado 13 de febrero en el Palacio de Congresos, de 10:00 a 20:00 (${p} ${p>1?'personas':'persona'}).`:`${name}, te esperamos en el ${t} del sábado 13 de febrero (${p} ${p>1?'personas':'persona'}). Llega 10 minutos antes a la sala San Zoilo.`;
  document.getElementById('fields').hidden=true;document.getElementById('ok').classList.add('show');
 });
 document.getElementById('again').addEventListener('click',()=>{form.reset();document.getElementById('fields').hidden=false;document.getElementById('ok').classList.remove('show')});
